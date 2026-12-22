@@ -299,7 +299,7 @@ footer{background:radial-gradient(ellipse at 20% 110%,#5a1530,#06070d 62%)}
 <h4>How it protects them</h4><ul><li>Saved passwords are encrypted with AES-128, using Fernet from Python's cryptography library.</li><li>Every sign-in attempt is logged with the time, whether it worked or not.</li><li>Passwords can be sorted by service and category, and the app has light, medium and dark themes.</li></ul>
 <h4>What I would improve</h4><ul><li>The sign-in log is a plain text file, so anyone with the computer could edit it.</li><li>Security questions can be guessed. A recovery key would be stronger.</li><li>Accounts sit in one JSON file. A proper encrypted database would suit it better.</li></ul></div></dialog>
 <dialog id="cmd" aria-label="Command box"><div id="co" aria-live="polite"></div><form id="cf"><label for="ci">visitor$</label><input id="ci" autocomplete="off" autocapitalize="off" spellcheck="false"></form></dialog>
-<div id="dock" dir="ltr"><button id="dc" aria-label="Open the command box" title="Command box (press /)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6l6 6-6 6M12 19h8"/></svg></button><button id="ds" aria-pressed="false" aria-label="Sound" title="Sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="wv" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="mu" d="M17 9l5 6M22 9l-5 6"/></svg></button><button id="da" hidden lang="ar" aria-label="العربية" title="العربية">ع</button></div>
+<div id="dock" dir="ltr"><button id="dc" aria-label="Open the command box" title="Command box (press /)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6l6 6-6 6M12 19h8"/></svg></button><button id="ds" aria-pressed="false" title="Turn sound on or off"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z"/><path class="wv" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/><path class="mu" d="M17 9l5 6M22 9l-5 6"/></svg><span>Sound</span></button><button id="da" hidden lang="ar" aria-label="العربية" title="العربية">ع</button></div>
 <style>
 #dock{position:fixed;z-index:19;right:16px;bottom:16px;display:flex;gap:4px;padding:4px;border-radius:99px;background:#1b2032;box-shadow:0 8px 30px #000a}
 #dock button{width:44px;height:44px;border:0;border-radius:50%;background:none;color:#f3f5fb;font-size:21px;font-weight:700;line-height:1}#dock button:hover,#dock [aria-pressed=true]{background:var(--red);color:#14040a}
@@ -308,6 +308,7 @@ footer{background:radial-gradient(ellipse at 20% 110%,#5a1530,#06070d 62%)}
 #co{max-height:50vh;overflow-y:auto;white-space:pre-wrap;overflow-wrap:anywhere}#co b{color:var(--red);font-weight:600}#cf{display:flex;gap:10px;align-items:center;margin-top:12px}#cf label{color:var(--red);font-weight:600}#ci{flex:1;min-width:0;min-height:44px;border:0;border-bottom:1.5px solid #ffffff55;background:none;color:inherit;font:inherit}#ci:focus{outline:0;border-color:var(--red)}
 [lang=ar] body,[lang=ar] button,#da{font-family:Cairo,"Red Hat Display",sans-serif}[lang=ar] h2,[lang=ar] h3,[lang=ar] .tile h3,[lang=ar] #say{letter-spacing:0;line-height:1.35}[lang=ar] em{font-style:normal}[lang=ar] #quick h2{padding-right:0;padding-left:60px}[lang=ar] #qx{right:auto;left:16px}
 footer{padding-bottom:96px!important}
+#dock #ds{width:auto;padding:0 14px;border-radius:99px;font-size:16px;display:flex;align-items:center;gap:7px}
 [lang=ar] header a:first-child{margin-right:0;margin-left:auto}[lang=ar] #skills h2{text-align:right}[lang=ar] .tile::before{left:12%}
 @media(min-width:801px){#dock{right:50%;transform:translateX(50%)}}
 @media(max-width:800px){[lang=ar] #dock{right:auto;left:16px}}
@@ -509,16 +510,16 @@ const PH=[['The sender is a lookalike','The company uses company.example. This c
 const FINE=['That one is fine','The address and time are normal here. Attackers copy real details, so look at what the email wants you to do.',''];
 const ph=$('phish'),found=new Set(),say3=a=>{$('ph3').textContent=a[0];$('pp1').textContent=a[1];$('pp2').textContent=a[2]};
 const tally=()=>{$('ps').textContent=`Found ${found.size} of 6`;if(found.size===6)$('pall').textContent='Start again'};tally();
-ph.addEventListener('click',e=>{const b=e.target.closest('.cl');if(!b)return;const k=+b.dataset.k;if(k>5){b.classList.add('fine');beep(220,.08);return say3(FINE)}
-  const was=found.size;found.add(k);b.classList.add('ok');beep(660,.09);tally();say3(PH[k]);
+ph.addEventListener('click',e=>{const b=e.target.closest('.cl');if(!b)return;const k=+b.dataset.k;if(k>5){b.classList.add('fine');beep(260,.16);return say3(FINE)}
+  const was=found.size;found.add(k);b.classList.add('ok');beep(660,.16);tally();say3(PH[k]);
   if(found.size===6&&was<6)$('pp2').textContent+=' That is all six. Next I would report it, remove it from other inboxes, block the sender and link, and check who clicked.'});
 $('pall').addEventListener('click',()=>{const reset=found.size===6;found.clear();ph.querySelectorAll('.cl').forEach(b=>{b.classList.remove('ok','fine');if(!reset&&+b.dataset.k<6){b.classList.add('ok');found.add(+b.dataset.k)}});
   if(reset){$('pall').textContent='Show me all six';say3(['Take a look','Read it like it landed in your own inbox. What would make you stop?',''])}else say3(['Six reasons to stop','Click any red part to see what is wrong and how I would check it.','']);tally()});
 
 /* ---------- Sound: off until asked for ---------- */
 let ac=null,hum=null,snd=false;
-function beep(f,l=.06,v=.05){if(!snd||!ac)return;const o=ac.createOscillator(),n=ac.createGain(),t=ac.currentTime;o.type='triangle';o.frequency.setValueAtTime(f,t);o.frequency.exponentialRampToValueAtTime(f*.7,t+l);n.gain.setValueAtTime(v,t);n.gain.exponentialRampToValueAtTime(.0001,t+l);o.connect(n).connect(ac.destination);o.start(t);o.stop(t+l)}
-const sound=on=>{snd=on;$('ds').setAttribute('aria-pressed',on);if(on){ac=ac||new AudioContext();ac.resume();if(!hum){hum=ac.createGain();hum.gain.value=0;hum.connect(ac.destination);[55,82.5,110.4].forEach(f=>{const o=ac.createOscillator();o.type='sine';o.frequency.value=f;o.connect(hum);o.start()})}hum.gain.setTargetAtTime(.012,ac.currentTime,.6);[330,440,660].forEach((f,i)=>setTimeout(()=>beep(f,.12),i*90))}else if(hum)hum.gain.setTargetAtTime(0,ac.currentTime,.1)};
+function beep(f,l=.11,v=.22){if(!snd||!ac)return;const o=ac.createOscillator(),n=ac.createGain(),t=ac.currentTime;o.type='triangle';o.frequency.setValueAtTime(f,t);o.frequency.exponentialRampToValueAtTime(f*.7,t+l);n.gain.setValueAtTime(v,t);n.gain.exponentialRampToValueAtTime(.0001,t+l);o.connect(n).connect(ac.destination);o.start(t);o.stop(t+l)}
+const sound=on=>{snd=on;$('ds').setAttribute('aria-pressed',on);if(on){ac=ac||new AudioContext();ac.resume();if(!hum){hum=ac.createGain();hum.gain.value=0;hum.connect(ac.destination);[165,220,330.6].forEach(f=>{const o=ac.createOscillator();o.type='sine';o.frequency.value=f;o.connect(hum);o.start()})}hum.gain.setTargetAtTime(.022,ac.currentTime,.6);[330,440,660].forEach((f,i)=>setTimeout(()=>beep(f,.3,.3),i*130))}else if(hum)hum.gain.setTargetAtTime(0,ac.currentTime,.1)};
 $('ds').addEventListener('click',()=>sound(!snd));
 document.addEventListener('click',e=>{if(e.target.closest('button,a,summary')&&!e.target.closest('.cl,#ds'))beep(420)});
 document.addEventListener('visibilitychange',()=>{if(ac)document.hidden?ac.suspend():snd&&ac.resume()});
