@@ -9,7 +9,7 @@
 <meta property="og:description" content="Projects in intrusion detection, incident response, digital forensics and vulnerability assessment.">
 <meta property="og:url" content="https://najwan786.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2306070d'/%3E%3Cpath d='M8 25V7l16 18V7' fill='none' stroke='%23ff4256' stroke-width='4'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,400;0,500;0,700;0,900;1,500;1,700&family=JetBrains+Mono:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=JetBrains+Mono:wght@400;600&display=swap">
 <style>
 /* One dark palette in every theme: near-black, silver type, one alert red */
 :root{color-scheme:dark;--bg:#06070d;--up:#10121c;--ink:#f3f5fb;--soft:#a9b0c3;--line:#ffffff1f;--red:#ff4256;--silver:linear-gradient(180deg,#fff 30%,#c3cadb 58%,#717b95)}
@@ -29,12 +29,13 @@ h2{font-size:clamp(44px,8vw,104px)}
 <body>
 
 <style>
-header{position:fixed;inset:0 0 auto;z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:0 26px;min-height:60px;background:linear-gradient(#06070d 55%,#06070d00)}
+header{position:fixed;inset:0 0 auto;z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:0 26px;min-height:60px;background:#06070d}
 header a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500;font-size:16px;border-bottom:2px solid #0000;transition:border-color .2s}
 header a:hover,header a.on{border-color:var(--red)}
 header a:first-child{font-weight:900;margin-right:auto;border:0}
+#qv{min-height:38px;padding:0 18px;border:0;border-radius:99px;background:var(--ink);color:#06070d;font-weight:700;font-size:15px}#qv:hover{background:var(--red)}
 #bar{position:fixed;z-index:21;top:0;left:0;height:3px;width:100%;background:var(--red);transform:scaleX(0);transform-origin:0 0}
-@media(max-width:700px){header{gap:0 13px}header a{font-size:14px}header a:first-child{width:100%;min-height:36px;padding-top:10px}}
+@media(max-width:700px){html{scroll-padding-top:96px}header{gap:0 13px}header a{font-size:14px}header a:first-child{min-height:44px}#qv{order:1}header a:first-child~a{order:3}header::after{content:"";width:100%;order:2}}
 #top{position:relative;height:100vh;height:100svh;min-height:560px;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:clamp(24px,5vh,56px)}
 #top canvas{position:absolute;inset:0;width:100%;height:100%}
 h1{position:relative;display:flex;justify-content:center;font-size:min(20.5vw,42vh);font-weight:900;letter-spacing:-.055em;line-height:.86;perspective:900px;pointer-events:none}
@@ -47,7 +48,7 @@ h1 span{display:block;padding:.04em .03em .06em 0;background:var(--silver);-webk
 .btn:hover{background:#fff}.btn.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 1.5px #ffffff66}.btn.alt:hover{background:#ffffff1c}
 </style>
 <div id="bar"></div>
-<header class="w"><a href="#top">Mohammed Najwan</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#play">Play</a><a href="#back">Background</a><a href="#contact">Contact</a></header>
+<header class="w"><a href="#top">Mohammed Najwan</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#case">Case</a><a href="#back">Background</a><a href="#contact">Contact</a><button id="qv">Quick view</button></header>
 
 <main>
 <section id="top" class="w">
@@ -58,10 +59,25 @@ h1 span{display:block;padding:.04em .03em .06em 0;background:var(--silver);-webk
 </section>
 
 <style>
-#about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:28px 64px;align-items:center}
-#about p{font-size:clamp(22px,2.9vw,36px);line-height:1.36;font-weight:500;letter-spacing:-.015em}
+#about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:28px 64px;align-items:start;padding-top:0}
+#about>div:last-child{padding-top:clamp(72px,11vw,150px)}#about h2{margin-bottom:24px}
+.hang{position:relative;height:640px}
+#badge{position:absolute;left:50%;top:0;width:270px;margin-left:-135px;padding:0;border:0;background:none;transform-origin:50% -40px;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+#badge:active{cursor:grabbing}
+.strap{display:block;width:30px;height:150px;margin:auto;background:repeating-linear-gradient(180deg,#0000 0 34px,#0003 34px 38px),linear-gradient(90deg,#b81f35,var(--red) 30% 70%,#b81f35)}
+.clip{display:block;width:38px;height:30px;margin:-4px auto -12px;position:relative;z-index:1;border-radius:6px;background:linear-gradient(#f3f5fb,#8a93a9)}
+.flip{display:block;position:relative;height:392px;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.3,1.2,.4,1)}
+#badge[aria-pressed=true] .flip{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;overflow:hidden;border-radius:18px;background:linear-gradient(160deg,#fff,#d5dbe8);color:#06070d;backface-visibility:hidden;-webkit-backface-visibility:hidden;text-align:left;box-shadow:0 30px 60px -20px #000}
+.face.bk{transform:rotateY(180deg);background:linear-gradient(160deg,#ff5a6c,#e22c42);padding:44px 20px 24px;font-size:17px;line-height:1.35}
+.face.bk b,.face.bk small{display:block}.face.bk b{font-size:16px;letter-spacing:-.02em;margin-bottom:16px}.face.bk small{font-size:14px}
+.face img{display:block;width:100%;height:232px;object-fit:cover;object-position:42% 22%}
+.face .nm{display:block;padding:14px 20px 0;font-size:27px;font-weight:900;letter-spacing:-.035em;line-height:1}
+.face .rl{display:block;padding:6px 20px 0;font-size:15px;font-weight:500;line-height:1.35}
+.face .ac{position:absolute;left:0;right:0;bottom:0;padding:9px 20px;background:var(--red);font-size:15px;font-weight:700}
+#say{font-size:clamp(22px,2.9vw,36px);line-height:1.36;font-weight:500;letter-spacing:-.015em}
 #say span{opacity:.42;transition:opacity .25s}#say span.lit{opacity:1}
-@media(max-width:800px){#about{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:800px){#about{grid-template-columns:minmax(0,1fr)}.hang{height:600px}#about>div:last-child{padding-top:0}}
 .belt{border-block:1px solid var(--line);padding-block:22px;overflow:hidden}
 .belt div{display:flex;width:max-content;animation:run 46s linear infinite}
 .belt div:nth-child(2){animation-direction:reverse;animation-duration:58s}
@@ -70,24 +86,26 @@ h1 span{display:block;padding:.04em .03em .06em 0;background:var(--silver);-webk
 .belt div:nth-child(2) span{color:var(--soft);font-weight:500;font-style:italic}
 @keyframes run{to{transform:translateX(-50%)}}
 </style>
-<section class="w sec" id="about"><h2>About</h2>
-  <p id="say">I like problems with an answer you can prove, such as a packet that should not be there. I finished my cyber security degree in 2026 and I am certified by ISC2. Next, I want to work where something looks wrong at 3am and somebody has to find out what it is, how far it got and what to do.</p>
+<section class="w sec" id="about"><div class="hang"><button id="badge" aria-pressed="false" aria-label="Access badge for Mohammed Najwan. Press to turn it over for contact details."><span class="strap"></span><span class="clip"></span><span class="flip"><span class="face"><img id="bpic" alt=""><span class="nm">Mohammed Najwan</span><span class="rl">Cyber security graduate<br>Sharjah, UAE</span><span class="ac">ISC2 Certified in Cybersecurity</span></span><span class="face bk"><small>Email</small><b>mnajwan2004@gmail.com</b><small>Code</small><b>github.com/Najwan786</b><small>Open to</small><b>SOC Analyst L1, junior security and IT support roles</b></span></span></button></div>
+  <div><h2>About</h2>
+  <p id="say">I like problems with an answer you can prove, such as a packet that should not be there. I finished my cyber security degree in 2026 and I am certified by ISC2. Next, I want to work where something looks wrong at 3am and somebody has to find out what it is, how far it got and what to do.</p><p class="hint" style="font-size:16px;letter-spacing:0">Drag the badge to swing it. Click it to turn it over.</p></div>
 </section>
 <div class="belt" id="belt" role="img" aria-label="Tools I have used: Microsoft Sentinel, Splunk, Wireshark, Nmap, Nessus, Greenbone, Autopsy, FTK Imager, Ghidra, IDA Pro, Hybrid Analysis, VirusTotal, Kali Linux, Parrot OS, Ubuntu, Windows Server 2022, Python, Cisco Packet Tracer"></div>
 
 <style>
 #skills h2{text-align:right;margin-bottom:clamp(32px,5vw,64px)}
-details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
-summary{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:clamp(16px,2.2vw,28px) 0;cursor:pointer;list-style:none;font-size:clamp(28px,4.6vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1.05;transition:padding .25s,color .25s}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"";flex:none;width:26px;height:26px;background:linear-gradient(var(--red),var(--red)) 50%/100% 4px no-repeat,linear-gradient(var(--red),var(--red)) 50%/4px 100% no-repeat;transition:transform .3s}
-details[open] summary::after{transform:rotate(135deg)}
-summary:hover{padding-left:18px;color:#fff}details[open] summary{color:var(--red)}
-details div{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:10px 48px;padding:0 0 32px;font-size:19px}
-details div p+p{color:var(--soft)}
-@media(max-width:800px){details div{grid-template-columns:minmax(0,1fr)}#skills h2{text-align:left}}
+.tiles{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.tile{position:relative;overflow:hidden;grid-column:span 2;min-height:230px;padding:26px;border-radius:18px;background:var(--up);display:flex;flex-direction:column;justify-content:flex-end;gap:8px;transition:color .25s}
+.tile::before{content:"";position:absolute;left:var(--x,85%);top:var(--y,10%);width:20px;height:20px;margin:-10px;border-radius:50%;background:var(--red);transition:transform .55s cubic-bezier(.3,.7,.2,1)}
+.tile>*{position:relative}.tile:nth-child(1){grid-column:span 3;grid-row:span 2}.tile:nth-child(2),.tile:nth-child(3){grid-column:span 3}
+.tile h3{font-size:clamp(28px,3.4vw,44px);font-weight:900;letter-spacing:-.04em;line-height:1}.tile:nth-child(1) h3{font-size:clamp(44px,6.4vw,84px)}
+.tile p{font-size:17px;line-height:1.45;max-width:30em}.tile p+p{color:var(--soft);font-size:16px;transition:color .25s}
+.tile svg{position:absolute;left:26px;right:26px;top:26px;width:calc(100% - 52px);height:42%}
+.tile svg rect{animation:eq 2.6s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:bottom}@keyframes eq{to{transform:scaleY(.35)}}
+@media(hover:hover){.tile:hover{color:#14040a}.tile:hover p+p{color:#14040a}.tile:hover::before{transform:scale(110)}.tile:hover svg{opacity:.25}}
+@media(max-width:800px){.tiles{grid-template-columns:minmax(0,1fr)}.tile:nth-child(n){grid-column:auto;grid-row:auto;min-height:0}.tile:nth-child(1){min-height:420px}#skills h2{text-align:left}}
 </style>
-<section class="w sec" id="skills"><h2>What I can do</h2><div id="list"></div></section>
+<section class="w sec" id="skills"><h2>What I can do</h2><div class="tiles" id="list"></div></section>
 
 <style>
 #work{padding-top:0}
@@ -112,6 +130,40 @@ details div p+p{color:var(--soft)}
     <li><h3>Network design</h3><p>Topologies built, configured and debugged in Cisco Packet Tracer.</p></li>
     <li><h3><a href="fifa23/">FIFA 23 website</a></h3><p>A multi-page site written by hand in HTML and CSS for a second-year project, 2024.</p></li>
   </ul>
+</section>
+
+<style>
+#case{background:#eef0f6;color:#0b0d16}
+#case h2{background:none;color:#0b0d16}#case .hint{color:#4a5166;max-width:40em;font-size:18px}
+.log{margin-top:clamp(32px,5vw,56px);border-top:3px solid #0b0d16}
+.log li{display:grid;grid-template-columns:5.5em 9em minmax(0,1.1fr) minmax(0,1.3fr);gap:4px 24px;padding:15px 0;border-bottom:1px solid #0b0d1626;align-items:baseline}
+.log code{font:600 15px/1.5 "JetBrains Mono",monospace}.log p{font-size:16px;color:#4a5166}.log b{font-size:17px;line-height:1.35}
+.log li.x{background:var(--red);margin-inline:-14px;padding-inline:14px;border-radius:8px;border:0;margin-top:6px}.log li.x p{color:#14040a}
+.steps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 64px;margin-top:48px}
+.steps h3{font-size:clamp(24px,2.6vw,32px);font-weight:900;letter-spacing:-.035em;line-height:1.1;margin-bottom:10px}.steps ul{list-style:disc;padding-left:1.1em}.steps li{margin-top:4px}
+#case pre{margin:12px 0 0;padding:18px;border-radius:12px;background:#0b0d16;color:#dfe4f2;font:14px/1.6 "JetBrains Mono",monospace;overflow-x:auto}
+@media(max-width:800px){.log li{grid-template-columns:5em minmax(0,1fr)}.log b,.log p{grid-column:1/-1}.steps{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="w sec" id="case"><h2>One alert, start to finish</h2>
+  <p class="hint">A practice investigation on made-up data. The question: a finance user has a sign-in from a new country. Is it travel, a VPN or somebody else?</p>
+  <ul class="log">
+    <li><code>09:02</code><code>192.0.2.10</code><b>Sign-in succeeds, Sharjah office</b><p>The user's normal place and time.</p></li>
+    <li><code>11:41</code><code>203.0.113.77</code><b>Six failed sign-ins in three minutes, Netherlands</b><p>Error 50126, wrong password. Never seen this address before.</p></li>
+    <li class="x"><code>11:45</code><code>203.0.113.77</code><b>Sign-in succeeds, Netherlands</b><p>The password was guessed or already known. No second check was asked for.</p></li>
+    <li><code>11:47</code><code>192.0.2.10</code><b>The user is still working in Sharjah</b><p>Two places at once, so this is not travel.</p></li>
+    <li class="x"><code>11:52</code><code>203.0.113.77</code><b>New inbox rule hides emails containing "invoice"</b><p>A VPN would not do this. It is a common step before invoice fraud.</p></li>
+  </ul>
+  <div class="steps">
+    <div><h3>Verdict: account taken over</h3><p>High confidence. The failed attempts, the overlap with the real user and the hidden inbox rule all point the same way. MITRE ATT&amp;CK: T1110, T1078.004 and T1564.008.</p></div>
+    <div><h3>What I would do</h3><ul><li>Sign the account out everywhere and reset the password</li><li>Save the inbox rule as evidence, then remove it</li><li>Search for the same address on other accounts</li><li>Escalate to L2 and warn the finance team</li></ul></div>
+    <div><h3>The query behind it</h3><pre>SigninLogs
+| where UserPrincipalName == "finance@contoso.com"
+| where TimeGenerated > ago(1d)
+| project TimeGenerated, IPAddress, Location,
+          ResultType, AppDisplayName
+| order by TimeGenerated asc</pre></div>
+    <div><h3>What I still do not know</h3><p>How the password got out, and whether any fake invoices were sent. I would need the mail trace and a short call with the user. Turning on multi-factor sign-in would very likely have stopped this one.</p></div>
+  </div>
 </section>
 
 <style>
@@ -154,14 +206,29 @@ footer{background:radial-gradient(ellipse at 20% 110%,#5a1530,#06070d 62%)}
 .card{background:#ffffff12;border-radius:16px;padding:10px 26px}
 .card li{padding:16px 0;border-top:1px solid var(--line);font-weight:700;font-size:18px;overflow-wrap:anywhere}.card li:first-child{border:0}
 .card small{display:block;font-size:15px;font-weight:500;color:var(--soft)}
-.end{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 28px;margin-top:clamp(56px,8vw,110px);font-size:15px;color:var(--soft)}.end>*{display:inline-flex;align-items:center;min-height:44px}
+#live{display:flex;margin-top:clamp(56px,9vw,130px);font-size:min(21vw,276px);line-height:.8;letter-spacing:-.05em;user-select:none;-webkit-user-select:none}#live span{flex:1.08;text-align:center;font-weight:300}#live span:nth-child(3){flex:.86}#live span:nth-child(4){flex:1.5}
+.end{display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 28px;margin-top:40px;font-size:15px;color:var(--soft)}.end>*{display:inline-flex;align-items:center;min-height:44px}
 @media(max-width:800px){.ct{grid-template-columns:minmax(0,1fr)}}
 </style>
 <footer class="w sec" id="contact"><div class="ct">
   <div><h2>Hiring for your SOC?</h2><p>I am open to SOC Analyst L1, junior security and IT support roles in the UAE. I am also happy to talk through any project here.</p>
   <div class="acts"><a class="btn" href="mailto:mnajwan2004@gmail.com">Email me</a><button class="btn alt" id="copy">Copy email</button></div></div>
   <ul class="card"><li><small>Email</small>mnajwan2004@gmail.com</li><li><small>Based in</small>Sharjah, UAE</li><li><small>Code</small><a href="https://github.com/Najwan786">github.com/Najwan786</a></li></ul>
-</div><div class="end"><span>© 2026 Mohammed Najwan</span><a href="#top">Back to top</a></div></footer>
+</div><div id="live" aria-hidden="true"><span>N</span><span>A</span><span>J</span><span>W</span><span>A</span><span>N</span></div><div class="end"><span>© 2026 Mohammed Najwan</span><a href="#top">Back to top</a></div></footer>
+
+<style>
+#quick{width:min(860px,calc(100vw - 24px));max-width:none;max-height:calc(100dvh - 24px);padding:clamp(24px,4vw,48px);border:0;border-radius:18px;background:#fff;color:#0b0d16;font-size:17px;overflow-y:auto}
+#quick::backdrop{background:#06070de0}
+#quick h2{background:none;color:#0b0d16;font-size:clamp(32px,5vw,52px);padding-right:60px}
+#quick>p{font-size:20px;font-weight:500;margin-top:8px;line-height:1.4}
+#quick dl{display:grid;grid-template-columns:8em minmax(0,1fr);gap:0 24px;margin:24px 0 0}#quick dt,#quick dd{margin:0;padding:11px 0;border-top:1px solid #0b0d1622;line-height:1.5}#quick dt{font-weight:700}
+#quick .acts{margin-top:24px}#quick .alt{color:#0b0d16;box-shadow:inset 0 0 0 1.5px #0b0d1666}#quick .btn:hover{background:#0b0d16;color:#fff}
+#qx{position:absolute;right:16px;top:16px;width:48px;height:48px;border:0;border-radius:50%;background:#eef0f6;font-size:26px;line-height:1}#qx:hover{background:var(--red)}
+@media(max-width:600px){#quick dl{grid-template-columns:minmax(0,1fr)}#quick dd{border:0;padding-top:0}#quick dt{padding-bottom:0}}
+</style>
+<dialog id="quick" aria-labelledby="qh"><button id="qx" aria-label="Close quick view">×</button><h2 id="qh">Mohammed Najwan</h2><p>Cyber security graduate looking for a SOC Analyst L1 role in the UAE.</p>
+<dl><dt>Now</dt><dd>In-house IT and email security for a company in Sharjah, since 2026</dd><dt>Degree</dt><dd>BSc (Hons) Cyber Security, Second Class Upper, Bath Spa University, 2026</dd><dt>Certified</dt><dd>ISC2 Certified in Cybersecurity (CC), March 2025</dd><dt>Tools</dt><dd>Microsoft Sentinel, Splunk, Wireshark, Nmap, Nessus, Autopsy, FTK Imager, Python</dd><dt>Projects</dt><dd>Rule-based intrusion detection, ransomware triage framework, digital forensics, vulnerability assessment</dd><dt>Languages</dt><dd>English, Malayalam, Hindi, Urdu, Arabic</dd><dt>Based in</dt><dd>Sharjah, UAE</dd></dl>
+<div class="acts"><a class="btn" href="mailto:mnajwan2004@gmail.com">mnajwan2004@gmail.com</a><button class="btn alt" id="qcase">See how I investigate</button></div></dialog>
 
 <script>
 {
@@ -174,7 +241,9 @@ const S=[
  ['Investigate','Acquire evidence, analyse it, and explain what it shows so somebody else can check it.','Autopsy, FTK Imager, Hybrid Analysis, VirusTotal. Still learning the deeper end of Ghidra and IDA Pro.'],
  ['Assess','Scan for weaknesses, rank the risk, and write it up in a report people can act on.','Nmap, Nessus, Greenbone (OpenVAS)'],
  ['Build','Write small tools and set up the networks and lab machines to test them on.','Python, Tkinter, HTML, CSS, JavaScript, Cisco Packet Tracer, Kali Linux, Windows Server 2022']];
-$('list').innerHTML=S.map((s,i)=>`<details name="s"${i?'':' open'}><summary>${s[0]}</summary><div><p>${s[1]}</p><p>${s[2]}</p></div></details>`).join('');
+S.push(['Next','Studying towards CompTIA Security+.','After ISC2 Certified in Cybersecurity, March 2025']);
+$('list').innerHTML=S.map((s,i)=>`<article class="tile">${i?'':`<svg viewBox="0 0 400 150" preserveAspectRatio="none" aria-hidden="true">${N(24).map(k=>{const h=[38,60,46,80,52,70,40,62,48,74,56,44,66,150,50,58,42,76,60,48,68,54,40,62][k];return`<rect x="${k*16.9}" y="${150-h}" width="11" height="${h}" fill="${k==13?'#ff4256':'#3a4159'}" style="animation-delay:${-(k*.37%2.6).toFixed(2)}s"/>`}).join('')}</svg>`}<h3>${s[0]}</h3><p>${s[1]}</p><p>${s[2]}</p></article>`).join('');
+$('list').addEventListener('pointerover',e=>{const t=e.target.closest('.tile');if(!t||t.contains(e.relatedTarget))return;const b=t.getBoundingClientRect();t.style.setProperty('--x',e.clientX-b.left+'px');t.style.setProperty('--y',e.clientY-b.top+'px')});
 
 const T=[['Microsoft Sentinel','Splunk','Wireshark','Nmap','Nessus','Greenbone','Autopsy','FTK Imager','Ghidra'],['IDA Pro','Hybrid Analysis','VirusTotal','Kali Linux','Parrot OS','Ubuntu','Windows Server 2022','Python','Cisco Packet Tracer']];
 $('belt').innerHTML=T.map(r=>`<div>${[...r,...r,...r,...r].map(t=>`<span>${t}</span>`).join('')}</div>`).join('');
@@ -298,6 +367,31 @@ $('start').addEventListener('click',()=>{if(run)return stop('paused','Resume');i
 g.addEventListener('pointermove',e=>{pad=Math.max(4,Math.min(COLS-4,(e.clientX-g.getBoundingClientRect().left)/u));if(!run)paint()});
 addEventListener('keydown',e=>{if(run&&/^Arrow(Left|Right)$/.test(e.key)){keys[e.key]=1;e.preventDefault()}});addEventListener('keyup',e=>{keys[e.key]=0});
 new IntersectionObserver(e=>{if(!e[0].isIntersecting&&run)stop('paused','Resume')}).observe(g);
+
+/* ---------- Badge: a pendulum you can drag, click to turn over ---------- */
+$('bpic').src=pic.src;
+const bd=$('badge');let ang=still?0:9,vel=0,grab=null,moved=0,bseen=false;
+const setB=()=>bd.style.transform=`rotate(${ang.toFixed(2)}deg)`;setB();
+const pend=()=>{if(!grab){vel+=-ang*.0085;vel*=.988;ang+=vel;setB()}if(bseen)requestAnimationFrame(pend)};
+if(!still)new IntersectionObserver(e=>{const v=e[0].isIntersecting;if(v&&!bseen){bseen=true;vel+=.7;requestAnimationFrame(pend)}else bseen=v}).observe(bd.parentNode);
+bd.addEventListener('pointerdown',e=>{const b=bd.parentNode.getBoundingClientRect();grab=[b.left+b.width/2,b.top-40];moved=0;bd.setPointerCapture(e.pointerId)});
+bd.addEventListener('pointermove',e=>{if(!grab)return;moved+=Math.abs(e.movementX)+Math.abs(e.movementY);if(moved<5)return;const n=Math.max(-50,Math.min(50,-Math.atan2(e.clientX-grab[0],Math.max(60,e.clientY-grab[1]))*57.3));vel=(n-ang)*.35;ang=n;setB()});
+const drop=()=>{grab=null;if(still){ang=0;setB()}};bd.addEventListener('pointerup',drop);bd.addEventListener('pointercancel',drop);
+bd.addEventListener('click',e=>{if(e.detail&&moved>=5)return;bd.setAttribute('aria-pressed',bd.getAttribute('aria-pressed')!=='true')});
+
+/* ---------- Quick view: also opens from a link ending in #quick ---------- */
+const qd=$('quick'),byHash=()=>{if(location.hash==='#quick'&&!qd.open)qd.showModal()};
+$('qv').addEventListener('click',()=>qd.showModal());$('qx').addEventListener('click',()=>qd.close());
+qd.addEventListener('click',e=>{if(e.target===qd){const b=qd.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)qd.close()}});
+qd.addEventListener('close',()=>{if(location.hash==='#quick')history.replaceState(null,'',location.pathname+location.search)});
+$('qcase').addEventListener('click',()=>{qd.close();$('case').scrollIntoView()});
+byHash();addEventListener('hashchange',byHash);
+
+/* ---------- Living name: letters thicken near the mouse, or in a slow wave ---------- */
+const lv=$('live'),ls=[...lv.children];let lx=null,lseen=false,wt=ls.map(()=>300);
+const wave=t=>{ls.forEach((l,i)=>{let g;if(lx===null)g=600+300*Math.sin(t/900-i*.85);else{const b=l.getBoundingClientRect();g=300+600*Math.max(0,1-Math.abs(lx-b.left-b.width/2)/(b.width*2))}wt[i]+=(g-wt[i])*.12;l.style.fontWeight=Math.round(wt[i])});if(lseen)requestAnimationFrame(wave)};
+if(still)ls.forEach(l=>l.style.fontWeight=900);else new IntersectionObserver(e=>{const v=e[0].isIntersecting;if(v&&!lseen){lseen=true;requestAnimationFrame(wave)}else lseen=v}).observe(lv);
+lv.addEventListener('pointermove',e=>{if(e.pointerType==='mouse')lx=e.clientX});lv.addEventListener('pointerleave',()=>lx=null);
 
 const copy=$('copy');
 copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('mnajwan2004@gmail.com');copy.textContent='Email copied'}catch{copy.textContent='Select the address to copy it'}setTimeout(()=>copy.textContent='Copy email',2500)});
