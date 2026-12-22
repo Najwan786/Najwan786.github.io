@@ -2,280 +2,271 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>EA SPORTS FIFA 23</title>
-<link rel="stylesheet" type="text/css" href="bootstrap.min.css">
-<link rel="stylesheet" type="text/css" href="style.css">
-<link rel="stylesheet" type="text/css" href="features.css">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mohammed Najwan portfolio</title>
+<meta name="description" content="Mohammed Najwan, cyber security graduate in Sharjah, UAE. Projects in intrusion detection, incident response, digital forensics and vulnerability assessment.">
+<meta property="og:title" content="Mohammed Najwan, cyber security graduate">
+<meta property="og:description" content="Five doors, five parts of the job: detect, respond, investigate, assess and build.">
+<meta property="og:url" content="https://najwan786.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231b1221'/%3E%3Cpath d='M8 25V7l16 18V7' fill='none' stroke='%23ffd75e' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..850&family=JetBrains+Mono:wght@400;600&display=swap">
 <style>
-body, html {
-            margin: 0;
-            padding: 0;
-            width: 100%;
-            height: 100%;
-            font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif
-}
- #splash {
-            background-color: rgb(255, 255, 255);
-            width: 100%;
-            height: 100%;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            position: fixed;
-            top: 0;
-            left: 0;
-}
-#main-content1 {
-            display: none;
-            width: 100%;
-            height: 100%;
-}
-
- .video-container {
-  width: 100%;
-  max-width: 100%; /* Set height to auto to maintain aspect ratio */
-  overflow: hidden;
-}
-
-.video-container video {
-  width: 100%;
-  height: auto; /* Ensure the video fills the container vertically */
-}
-/* CSS for the video container */
-.video_container1 {
-    position: relative;
-    width: 80%; /* Adjust width as desired */
-    max-width: 800px; /* Maximum width for responsiveness */
-    margin: 0 auto; /* Center the container horizontally */
-}
-
-.video_container1 video {
-    width: 100%;
-    height: auto;
-}
-
-/* CSS for the image overlay */
-.image_overlay {
-    position: absolute;
-    top: 10%;
-    left: 20%;
-
-
-}
-        .navbar-nav .nav-link {
-            transition: color 0.3s ease;
-        }
-        .navbar-nav .nav-link:hover {
-            color: #ff5733; /* Change to your desired hover color */
-        }
-
-        /* Animation for footer social icons */
-        .social_icon ul li a img {
-            transition: transform 0.3s ease;
-        }
-        .social_icon ul li a img:hover {
-            transform: rotate(360deg); /* Rotate the image on hover */
-        }
-
-        /* Animation for shop button */
-        .shop_bt_2 a {
-            background-color: #000;
-            color: #fff;
-            padding: 10px 20px;
-            text-decoration: none;
-            transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
-        }
-        .shop_bt_2 a:hover {
-            background-color: #ff5733; /* Change to your desired hover background color */
-            color: #fff; /* Change to your desired hover text color */
-            transform: scale(1.1); /* Pulse effect on hover */
-        }
-
-        /* Animation for images */
-        .image_2 img {
-            transition: transform 0.3s ease;
-        }
-        .image_2 img:hover {
-            transform: scale(1.05); /* Zoom effect on hover */
-        }
-
-        /* General animation settings */
-        @keyframes fadeIn {
-            from { opacity: 0; }
-            to { opacity: 1; }
-        }
-        body {
-            animation: fadeIn 1s ease-in-out;
-            font-family: Arial, sans-serif;
-        }
-        a { cursor: url('data:image/x-icon;base64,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'),
-         auto; }
-        
-    </style>
+/* Lights off is the default room; .lit on <html> is the same room with the lights on */
+:root{color-scheme:dark;--bg:#1b1221;--wall:#2a1c32;--floor:#130c18;--ink:#f8eff4;--soft:#cbb8c6;--line:#f8eff433;--glow:#8c3557;--lamp:#ffd75e}
+:root.lit{color-scheme:light;--bg:#f4eaf0;--wall:#e3d2dd;--floor:#c9b3c2;--ink:#1b1221;--soft:#5d4a59;--line:#1b122133;--glow:#f3a9c2;--lamp:#8a5a00}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Archivo,system-ui,sans-serif;overflow-x:clip;transition:background .5s,color .5s}
+h1,h2,h3,p,ul,ol{margin:0;padding:0}ul,ol{list-style:none}
+h1,h2{font-weight:800;font-stretch:118%;line-height:1.02;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(32px,5vw,60px)}
+a{color:inherit;text-underline-offset:4px}button{font:inherit;color:inherit;cursor:pointer}
+.w{padding-inline:max(20px,calc((100vw - 1200px)/2))}
+.lead{color:var(--soft);max-width:36em;margin-top:14px}
+:focus-visible{outline:3px solid var(--lamp);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-	<!-- header section start -->
-	<div class="header_section">
-		<nav class="navbar navbar-expand-lg navbar-light bg-light">
-            <div class="logo"><a href="index.html"><img src="image/1.png"></a></div>
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-              <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-              <ul class="navbar-nav mr-auto">
-                <li class="nav-item">
-                  <a class="nav-link" href="index.html">HOME</a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="about.html">ABOUT</a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="FEATURES.html">NEW FEATURES</a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="ULTIMATE TEAM.html">ULTIMATE TEAM</a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="Fifa world cup.html">FIFA WORLD CUP™</a>
-                </li>
-                <li class="nav-item active">
-                  <a class="nav-link" href="NEWS.html">NEWS & MEDIA</a>
-                </li>
-                <li class="nav-item">
-                  <a class="nav-link" href="https://www.ea.com/games/fifa/compete/fgs-23?isLocalized=true">FIFA GLOBAL SERIES</a>
-                </li>
-              </ul>
-            </div>
-          </nav>
-              <div class="video-container">
-                <video autoplay muted loop>
-                  <source src="image/fifa official gameplay deepdive.mp4" type="video/mp4">
-                  Your browser does not support the video tag.
-                </video>
-                <div class="image_1"><img src="images/img-1.png"></div>
-                <div id="splash">
-                  <img src="image/1.png" alt="FIFA 23 Logo">
-                </div>
-                <div id="main-content1">
-                </div>
-                <script src="javascript1.js"></script>
-  <!-- banner section end -->
-  <!-- about section start -->
-  <div class="about_section layout_padding">
-    <div class="container">
-      <div class="row">
-        <div class="col-md-6">
-          <div class="image_2"><img src="image/1.jpg"></div>
-        </div>
-        <div class="col-md-6">
-          <h1 class="about_text">ABOUT FIFA 23</h1>
-          <p class="lorem_text">Welcome to the world of FIFA 23, where soccer comes to life with unparalleled realism and excitement. Developed by EA Sports, FIFA 23 builds upon the success of its predecessors to deliver the ultimate soccer gaming experience.</p>
-          <div class="shop_bt_2"><a href="https://www.ea.com/en-gb/games/fifa/fifa-23/buy/pc">BUY NOW</a></div>
-        </div>
-      </div>
-    </div>
+
+<style>
+header{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;gap:0 24px;min-height:60px;background:color-mix(in srgb,var(--bg) 97%,transparent)}
+header a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500}
+header a:hover{text-decoration:underline}header a:first-child{font-weight:800;margin-right:auto}
+#sw{display:flex;align-items:center;gap:10px;min-height:44px;background:none;border:0;padding:0;font-weight:600}
+#sw i{width:26px;height:38px;border-radius:5px;background:#e9dfe5;padding:4px;box-shadow:0 0 0 1px #0004}
+#sw i::before{content:"";display:block;height:15px;border-radius:3px;background:#fff;box-shadow:0 2px 3px #0007;transform:translateY(15px);transition:transform .15s}
+.lit #sw i::before{transform:none}
+@media(max-width:700px){header{gap:0 16px}header a:not(:first-child){display:none}}
+
+#fly{height:240vh;position:relative}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;perspective:900px;display:grid;place-items:center;background:radial-gradient(circle at 50% 50%,var(--glow),var(--bg) 68%)}
+#cam{position:absolute;left:50%;top:50%;transform-style:preserve-3d}
+.ring{position:absolute;transform-style:preserve-3d}
+.ring svg{position:absolute;display:block;border-radius:6px;backface-visibility:visible}
+.mid{position:relative;text-align:center;width:min(86vw,500px)}
+.mid h1{font-size:clamp(36px,5.6vw,62px)}
+.mid>p{margin:16px auto 20px;max-width:24em;font-size:clamp(16px,1.5vw,18px);line-height:1.4}
+.board{display:flex;justify-content:center;align-items:center;gap:12px;margin-top:18px;font-size:clamp(24px,3vw,34px);font-weight:700}
+.board b{display:block;width:6.4em;padding:.16em 0 .2em;background:linear-gradient(#fff 49%,#d6c9d1 49% 51%,#f6eef2 51%);color:#1b1221;border-radius:6px;box-shadow:0 5px 0 #0005;transform-origin:50% 50%}
+.board b.flip{animation:flip .5s}
+@keyframes flip{0%{transform:rotateX(0)}45%{transform:rotateX(-88deg)}55%{transform:rotateX(88deg)}100%{transform:rotateX(0)}}
+.go{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;background:var(--ink);color:var(--bg);font-weight:700;text-decoration:none;border-radius:6px}
+.go:hover{background:var(--lamp)}
+@media(prefers-reduced-motion:reduce){#fly{height:100vh}}
+</style>
+<header class="w"><a href="#top">Mohammed Najwan</a><a href="#doors">Projects</a><a href="#time">Timeline</a><a href="#tools">Tools</a><a href="#contact">Contact</a><button id="sw" aria-pressed="false"><span>Lights</span><i></i></button></header>
+
+<main>
+<section id="fly"><div class="stage" id="top">
+  <div id="cam" aria-hidden="true"></div>
+  <div class="mid" id="mid">
+    <h1>Mohammed Najwan</h1>
+    <div class="board"><span>I</span><b id="verb">detect</b></div>
+    <p>Cyber security graduate in Sharjah, UAE, working towards a SOC analyst role.</p>
+    <a class="go" href="#doors">Open the doors</a>
   </div>
-  <!-- about section end -->
-  <!-- product section start -->
-  <div class="product_section layout_padding">
-    <div class="container">
-      <div class="product_text">Our <span style="color: #5ca0e9;">products</span></div>
-      <p class="long_text">
-        <div class="product_section_2">
-          <div class="row">
-            <div class="col-md-6">
-              <div class="text-center"> <!-- Added to center align -->
-                <div class="image_2"><img src="image/new1.jpg"></div>
-              </div>
-              <div class="price_text">Price AED <span style="color: #3a3a38;">350</span></div>
-              <h1 class="game_text">Video Game</h1>
-              <p class="long_text">Dive into the exhilarating world of football with FIFA 23, the latest installment in the iconic FIFA franchise. Experience the thrill of the beautiful game like never before with cutting-edge gameplay, stunning visuals, and innovative features. Whether you're competing against friends in fast-paced matches, embarking on a journey to football glory in Career Mode, or building your ultimate dream team in Ultimate Team, FIFA 23 offers unparalleled authenticity and excitement. With realistic player movements, immersive stadiums, and dynamic weather effects, every match feels like a true spectacle. Get ready to step onto the pitch and write your own footballing story in FIFA 23.</p>
-            </div>
-            <div class="col-md-6">
-              <div class="text-center"> <!-- Added to center align -->
-                <div class="image_2"><img src="image/new2.jpg"></div>
-              </div>
-              <div class="price_text">Price AED <span style="color: #3a3a38;">500</span></div>
-              <h1 class="game_text">Video Game</h1>
-              <p class="long_text">Dive into the ultimate football experience with FIFA 23 Ultimate Edition. Immerse yourself in the world's most popular sport with unparalleled realism and excitement. Featuring exclusive content and bonuses, the Ultimate Edition offers fans the complete package to elevate their FIFA journey. Unleash the power of next-gen consoles with stunning graphics and lifelike player animations, bringing every match to life in breathtaking detail. Build your dream team with access to exclusive Ultimate Team packs, featuring top players from around the world. Dominate the pitch in style with exclusive Ultimate Team kits and stadium customization options. Plus, enjoy early access to the game, allowing you to hit the ground running and start your footballing adventure before anyone else.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-  <!-- product section end -->
-  <!-- video section start -->
-  <div class="video_container1">
-    <video autoplay muted loop>
-        <source src="image/FIFA 23 Reveal Trailer _ The World’s Game.mp4" type="video/mp4">
-        Your browser does not support the video tag.
-    </video>
-    <!-- Image positioned within the video container -->
-    <div class="image_overlay">
-        <img src="image/x3y46ooo.png" alt="Overlay Image">
-    </div>
-</div>
-</div>
-</div>
-</div>
-</div>
-  <!-- video section end -->
-  <!-- testimonial section start -->
-  
-  <!-- contact section end -->
-  <!-- footer section start -->
-  <div class="section_footer ">
-      <div class="container"> 
-          <div class="footer_section_2">
-            <div class="row">
-                <div class="col-sm-6 col-md-6 col-lg-3">
-                  <h2 class="account_text">About FIFA 23</h2>
-                  <p class="ipsum_text_2">EA SPORTS™ FIFA and Marvel unite to bring more of football’s fan-favourites back to the pitch in FIFA 23, transforming FUT Heroes into Super Heroes.</p>
-                </div>
-                <div class="col-sm-6 col-md-6 col-lg-3">
-                  <h2 class="account_text">LATEST NEWS</h2>
-                  <div class="useful_link">
-                    <ul>
-                      <li><a href="https://www.ea.com/en-gb/games/fifa/fifa-23/news">FIFA 23 NEWS</a></li>
-                      <li><a href="https://www.ea.com/en-gb/games/fifa/fifa-mobile">FIFA MOBILE</a></li>
-                      <li><a href="https://www.ea.com/games/fifa/compete/fgs-23?isLocalized=true">FIFA GLOBAL SERIES</a></li>
-                    </ul>
-                  </div>
-                </div>
-                <div>
-                </div>
-          <div class="col-sm-6 col-md-6 col-lg-3">
-            <h2 class="account_text">CONTACT US</h2>
-            <input type="" class="email_text" placeholder="Enter Your Email" name="Enter Your Email">
-            <button class="subscribr_bt">SUBMIT</button>
-          </div>
-        </div>
-      </div>
-      <div class="social_icon">
-        <ul>
-          <li><a href="https://www.facebook.com/groups/223890916173390/"><img src="image/fb-icon.png"></a></li>
-          <li><a href="https://twitter.com/EASFCDirect?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor"><img src="image/twitter-icon.png"></a></li>
-          <li><a href="https://lk.linkedin.com/posts/easports_fifa-23-the-fifa-world-cup-activity-7000577728001302529-a0wc"><img src="image/linkdin-icon.png"></a></li>
-          <li><a href="https://www.instagram.com/easportsfut/?hl=en"><img src="image/instagram-icon.png"></a></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-  <!-- footer section end -->
-  <!-- copyright section start -->
-  <div class="copyright_section">
-    <div class="container">
-      <p class="copyright_text">Copyright 2024 All Right Reserved By <a href="https://www.ea.com/en-gb/games/fifa/fifa-23">EA SPORTS FIFA 23</p>
-    </div>
-  </div>
-  <!-- copyright section end -->
-    <!-- sidebar -->
-    <script src="javascript2.js"></script>
-    <script src="javascript3.js"></script>
-    <script src="javascript4.js"></script>
+</div></section>
+
+<style>
+#doors{padding-top:clamp(64px,9vw,120px);background:var(--wall);transition:background .5s;position:relative}
+.hall{position:relative;margin-top:clamp(28px,4vw,52px);padding-bottom:34px;background:linear-gradient(var(--wall) calc(100% - 64px),var(--floor) 0)}
+.row{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,2.4vw,34px)}
+.door{position:relative;display:block;width:100%;aspect-ratio:1/2.05;padding:0;border:9px solid #0f0914;border-bottom-width:4px;background:#0f0914;border-radius:4px 4px 0 0;box-shadow:0 14px 14px -6px #0008;overflow:hidden}
+.in{position:absolute;inset:0;overflow:hidden;background:linear-gradient(#fff,var(--c))}
+.in svg{position:absolute;left:14%;top:26%;width:72%;height:auto;border-radius:4px}
+.leaf{position:absolute;top:0;bottom:0;width:50.5%;transition:transform .75s cubic-bezier(.6,0,.2,1);background:linear-gradient(90deg,#fff3,#0000 14% 84%,#0004),linear-gradient(#0000 66%,#0002 66% 67%,#0000 67%),var(--c)}
+.leaf.l{left:0;border-right:2px solid #0006}.leaf.r{right:0;border-left:2px solid #fff4}
+.leaf::before{content:"";position:absolute;top:9%;height:20%;width:46%;background:linear-gradient(125deg,#1b1221 45%,#5b4a63 46% 58%,#1b1221 59%);border:3px solid #0004}
+.l::before{right:0;border-right:0!important;border-radius:8px 0 0 8px}.r::before{left:0;border-left:0!important;border-radius:0 8px 8px 0}
+.leaf::after{content:"";position:absolute;bottom:0;height:9%;left:0;right:0;background:repeating-linear-gradient(120deg,#1b1221 0 12px,#ffd75e 12px 24px)}
+.door[aria-expanded=true] .l{transform:translateX(-88%)}.door[aria-expanded=true] .r{transform:translateX(88%)}
+.sign{position:absolute;z-index:2;left:50%;top:41%;transform:translateX(-50%);padding:.25em .6em;background:#fff;color:#1b1221;font-weight:800;font-stretch:112%;font-size:clamp(13px,1.55vw,20px);line-height:1.3;border-radius:3px;box-shadow:0 2px 0 #0005;transition:top .6s}
+.door[aria-expanded=true] .sign{top:5%}
+.led{position:absolute;z-index:2;right:0;top:52%;width:7px;height:26px;border-radius:3px;background:#ff4b3e;box-shadow:0 0 10px #ff4b3e}
+.door[aria-expanded=true] .led{background:#5cf08f;box-shadow:0 0 12px #5cf08f}
+.door:hover .leaf.l{transform:translateX(-7%)}.door:hover .leaf.r{transform:translateX(7%)}
+.door[aria-expanded=true]:hover .l{transform:translateX(-88%)}.door[aria-expanded=true]:hover .r{transform:translateX(88%)}
+#torch{position:absolute;inset:0;z-index:5;pointer-events:none;background:radial-gradient(circle 230px at var(--x,14%) var(--y,46%),#ffe9b01c 0,#0000 55%,#150c1ab0 100%);transition:opacity .4s}
+.lit #torch{opacity:0}@media(hover:none){#torch{display:none}}
+#room{background:var(--c);color:#1b1221;padding-block:clamp(36px,5vw,72px);transition:background .5s}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:28px 56px;align-items:center}
+#room h3{font-size:clamp(26px,3.2vw,40px);font-weight:800;font-stretch:112%;line-height:1.08;letter-spacing:-.02em}
+#room .txt p{margin-top:14px;font-size:18px}#room .txt p+p{font-size:16px;font-weight:600}
+#room .art svg{display:block;width:100%;max-width:400px;height:auto;margin:auto;border-radius:10px;box-shadow:0 18px 40px #0004}
+.cap{background:#fff;border:2px solid #1b1221;border-radius:6px;overflow:hidden}
+.top{display:flex;flex-wrap:wrap;gap:0 16px;align-items:center;justify-content:space-between;padding:6px 14px;font-weight:700}
+.top button{background:none;border:0;min-height:44px;padding:0;text-decoration:underline;text-underline-offset:4px}
+.pk{display:grid;grid-template-columns:4.6em 8em minmax(0,1fr);gap:0 10px;width:100%;padding:10px 14px;border:0;border-top:1px solid #1b122122;text-align:left;font:13px/1.4 "JetBrains Mono",ui-monospace,monospace;background:var(--k)}
+.pk span{overflow-wrap:anywhere}.pk:hover{box-shadow:inset 0 0 0 2px #1b1221}
+.pk[aria-pressed=true]{background:#1b1221;color:#fff}.pk.hit{background:#a40018;color:#fff6b0;font-weight:600}
+#why{padding:14px;border-top:2px solid #1b1221;min-height:150px;font-size:16px}
+#room :focus-visible{outline-color:#1b1221}
+@media(max-width:800px){.row{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:38%;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:20px;padding-bottom:20px}.door{scroll-snap-align:start}.sign{font-size:15px}.two{grid-template-columns:minmax(0,1fr)}.pk{grid-template-columns:4.6em minmax(0,1fr)}.pk span:nth-child(2){grid-area:2/2;opacity:.7}.pk span:nth-child(3){grid-area:1/2}}
+.more{background:var(--bg);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px;padding-block:clamp(40px,5vw,72px)}
+.more li{display:grid;grid-template-columns:84px minmax(0,1fr);gap:4px 18px;align-items:start;grid-template-rows:auto 1fr}.more svg{width:84px;height:84px;border-radius:6px;grid-row:span 2}
+.more h3{font-size:20px;line-height:1.2}.more p{color:var(--soft);font-size:16px;line-height:1.45}
+@media(max-width:800px){.more{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="doors">
+  <div class="w"><h2>Five doors, five parts of the job</h2><p class="lead">Each one opens onto university or personal work. Pick a door.</p></div>
+  <div class="hall" id="hall"><div class="w row" id="row"></div><div id="torch"></div></div>
+  <div class="w" id="room" aria-live="polite"></div>
+  <ul class="w more" id="more"></ul>
+</section>
+
+<style>
+#time{padding-block:clamp(64px,9vw,120px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:0 64px;align-items:start}
+.yr{position:sticky;top:26vh}
+.yr output{display:block;font-size:clamp(96px,17vw,220px);font-weight:850;font-stretch:112%;line-height:.95;letter-spacing:-.05em;font-variant-numeric:tabular-nums;margin-top:12px;color:var(--lamp)}
+#time ol{border-left:3px solid var(--line);padding-block:12vh 16vh}
+#time li{position:relative;padding:0 0 clamp(64px,15vh,130px) 34px;opacity:.62;transition:opacity .3s}
+#time li:last-child{padding-bottom:0}
+#time li::before{content:"";position:absolute;left:-10px;top:6px;width:17px;height:17px;border-radius:50%;background:var(--bg);border:3px solid var(--soft)}
+#time li.on{opacity:1}#time li.on::before{background:var(--lamp);border-color:var(--lamp);box-shadow:0 0 22px var(--lamp)}
+#time h3{font-size:25px;line-height:1.2}#time li p{margin-top:6px;max-width:34em}#time li p:first-of-type{font-weight:600}
+@media(max-width:800px){#time{grid-template-columns:minmax(0,1fr)}.yr{top:60px;z-index:3;background:var(--bg);padding-block:12px;transition:background .5s}.yr output{font-size:76px;margin-top:2px}#time ol{padding-block:32px 0;margin-left:9px}#time li{padding-left:26px}}
+</style>
+<section class="w" id="time">
+  <div class="yr"><h2>Rewind</h2><output id="yr">2026</output></div>
+  <ol>
+    <li data-y="2026" class="on"><h3>Al Othaiman General Trading, Sharjah</h3><p>November 2026 to now</p><p>Administration and accounts, and the company's in-house IT person. I handle email security and phishing, and I am working on the company website.</p></li>
+    <li data-y="2026"><h3>BSc (Hons) Cyber Security, Second Class Upper</h3><p>Finished September 2026</p><p>Bath Spa University, Ras Al Khaimah campus. Modules included digital forensics, networking, cyber offence, cyber resilience and critical infrastructure.</p></li>
+    <li data-y="2025"><h3>ISC2 Certified in Cybersecurity (CC)</h3><p>March 2025</p><p>Security principles, governance, identity and access management, networking and cloud security. Next target: CompTIA Security+.</p></li>
+    <li data-y="2024"><h3>First website, written by hand</h3><p>2024</p><p>A multi-page FIFA 23 site in HTML and CSS, built for a second-year project and put online with GitHub Pages.</p></li>
+    <li data-y="2023"><h3>Started the degree</h3><p>September 2023</p><p>Cyber Security at Bath Spa University, Ras Al Khaimah campus.</p></li>
+  </ol>
+</section>
+
+<style>
+#tools{background:var(--wall);padding-block:clamp(56px,7vw,100px);transition:background .5s}
+#tools dl{margin:32px 0 0;border-top:3px solid var(--ink)}
+#tools dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:2px 40px;padding:16px 0;border-bottom:1px solid var(--line);font-size:18px}
+dt{font-weight:700}dd{margin:0}
+@media(max-width:800px){#tools dl div{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="w" id="tools">
+  <h2>Tools I have used</h2>
+  <p class="lead">All from degree modules, labs and projects. I am still learning the deeper end of Ghidra and IDA Pro.</p>
+  <dl>
+    <div><dt>Monitoring and SIEM</dt><dd>Microsoft Sentinel, Splunk</dd></div>
+    <div><dt>Network and scanning</dt><dd>Wireshark, Nmap, Nessus, Greenbone (OpenVAS), Cisco Packet Tracer</dd></div>
+    <div><dt>Forensics</dt><dd>Autopsy, FTK Imager</dd></div>
+    <div><dt>Malware analysis</dt><dd>Ghidra, IDA Pro, Hybrid Analysis, VirusTotal</dd></div>
+    <div><dt>Systems</dt><dd>Kali Linux, Parrot OS, Ubuntu, Windows Server 2022</dd></div>
+    <div><dt>Code</dt><dd>Python, Tkinter, HTML, CSS, JavaScript</dd></div>
+    <div><dt>Languages</dt><dd>Malayalam (native), English (fluent), Hindi and Urdu (professional), Arabic (intermediate)</dd></div>
+  </dl>
+</section>
+</main>
+
+<style>
+footer{background:#ffd75e;color:#1b1221;padding-block:clamp(56px,8vw,110px) 24px}
+footer h2{font-size:clamp(38px,7vw,88px);max-width:11em}
+footer p{max-width:36em;margin-top:18px;font-size:18px}
+.act{display:flex;flex-wrap:wrap;gap:14px 28px;align-items:center;margin-top:30px}
+.act a{font-size:clamp(20px,3vw,32px);font-weight:750;overflow-wrap:anywhere}
+.act button{background:#1b1221;color:#fff;border:0;border-radius:6px;min-height:48px;padding:0 22px;font-weight:700}
+.act button:hover{background:#4a2f58}
+footer :focus-visible{outline-color:#1b1221}
+.end{display:flex;flex-wrap:wrap;gap:0 28px;margin-top:64px;font-size:15px}.end>*{display:inline-flex;align-items:center;min-height:44px}
+</style>
+<footer class="w" id="contact">
+  <h2>Hiring for a SOC or security team?</h2>
+  <p>I am open to SOC Analyst L1, junior security and IT support roles in the UAE. I am also happy to talk through any project here.</p>
+  <div class="act"><a href="mailto:mnajwan2004@gmail.com">mnajwan2004@gmail.com</a><button id="copy">Copy email</button></div>
+  <div class="end"><a href="https://github.com/Najwan786">github.com/Najwan786</a><a href="#top">Back to top</a><span>© 2026 Mohammed Najwan</span></div>
+</footer>
+
+<script>
+{
+const $=i=>document.getElementById(i),still=matchMedia('(prefers-reduced-motion:reduce)').matches,N=n=>[...Array(n).keys()];
+const D='#1b1221',C=['#7cc4f5','#ffb35c','#c5a3f0','#8fd694','#ff9a8d','#6fd3cf','#f2a7cf','#f3df8b'];
+/* Small drawings, one per project. They appear on the ring, behind the doors and in the list. */
+const ART=[
+ ()=>N(8).map(i=>`<rect x="10" y="${12+i*12.5}" width="${i==4?100:[70,88,54,80,0,62,92,46][i]}" height="8" rx="2" fill="${i==4?'#d3122b':D}"/>`).join(''),
+ ()=>`<circle cx="60" cy="60" r="44" fill="none" stroke="${D}" stroke-width="5" stroke-dasharray="18 9"/><circle cx="60" cy="60" r="27" fill="#d3122b"/><path d="M60 43v22M60 72v5" stroke="#fff" stroke-width="7"/>`+[[12,12],[108,12],[12,108],[108,108]].map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="8" fill="${D}"/>`).join(''),
+ ()=>N(6).map(i=>`<path d="M${60-8-i*7} ${92-i*3}V${56-i}a${8+i*7} ${9+i*7} 0 0 1 ${16+i*14} 0v${26+i*2}" fill="none" stroke="${i==3?'#d3122b':D}" stroke-width="4" stroke-linecap="round"/>`).join(''),
+ ()=>N(25).map(i=>{const x=i%5,y=i/5|0,s=x+4-y;return`<rect x="${11+x*20}" y="${11+y*20}" width="17" height="17" rx="2" fill="${s>6?'#d3122b':s>4?'#ff8a3c':s>2?'#ffe07a':'#fff'}"/>`}).join(''),
+ ()=>`<path d="M38 56V40a22 22 0 0 1 44 0v16" fill="none" stroke="${D}" stroke-width="10"/><rect x="24" y="54" width="72" height="50" rx="7" fill="${D}"/><circle cx="60" cy="74" r="7" fill="#fff"/><path d="M60 76v16" stroke="#fff" stroke-width="6"/>`,
+ ()=>N(4).map(i=>`<path d="M${36+i*16} 14v92M14 ${36+i*16}h92" stroke="${D}" stroke-width="5"/>`).join('')+`<rect x="28" y="28" width="64" height="64" rx="6" fill="${D}"/><rect x="46" y="46" width="28" height="28" rx="3" fill="#fff"/>`,
+ ()=>`<path d="M60 24L24 62M60 24l36 38M24 62l-8 36M24 62l24 36M96 62L74 98M96 62l10 36" stroke="${D}" stroke-width="4"/>`+[[60,24,13],[24,62,10],[96,62,10],[16,98,8],[48,98,8],[74,98,8],[106,98,8]].map((p,i)=>`<circle cx="${p[0]}" cy="${p[1]}" r="${p[2]}" fill="${i?D:'#d3122b'}"/>`).join(''),
+ ()=>`<rect x="12" y="18" width="96" height="84" rx="6" fill="#fff"/><path d="M12 24a6 6 0 0 1 6-6h84a6 6 0 0 1 6 6v10H12z" fill="${D}"/><rect x="22" y="44" width="76" height="24" fill="#8fd694"/><path d="M22 78h30M22 88h30M64 78h34M64 88h22" stroke="${D}" stroke-width="5"/>`
+];
+const art=(i,s='')=>`<svg viewBox="0 0 120 120" aria-hidden="true" ${s}><rect width="120" height="120" fill="${C[i]}"/>${ART[i]()}</svg>`;
+
+/* Ring of screens */
+const cam=$('cam'),mid=$('mid'),fly=$('fly'),RINGS=4,GAP=205;let built=0;
+const build=()=>{
+  const w=innerWidth,h=innerHeight,R=Math.max(330,Math.min(520,Math.max(h*.62,w*.36))),n=12,cw=2*Math.PI*R/n*.86,ch=GAP*.88;
+  if(built===R)return;built=R;
+  cam.innerHTML=N(RINGS).map(r=>`<div class="ring" style="transform:translateZ(${-r*GAP}px)">${N(n).map(k=>art((k*3+r*5)%8,`preserveAspectRatio="xMidYMid slice" style="width:${cw}px;height:${ch}px;left:${-cw/2}px;top:${-ch/2}px;opacity:${1-r*.13};transform:rotateZ(${k*30+r*11}deg) translateY(${-R}px) rotateX(-90deg)"`)).join('')}</div>`).join('');
+};
+build();addEventListener('resize',build);
+let mx=0,my=0,tx=0,ty=0;
+addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5}});
+const place=t=>{
+  const span=fly.offsetHeight-innerHeight,p=span>0?Math.min(1,Math.max(0,scrollY/span)):0;
+  if(scrollY<fly.offsetHeight){
+    tx+=(mx-tx)*.06;ty+=(my-ty)*.06;
+    cam.style.transform=`rotateX(${-ty*9}deg) rotateY(${tx*9}deg) translateZ(${50+p*p*1650}px) rotateZ(${t*.004+p*150}deg)`;
+    const o=Math.max(0,1-p*2.6);mid.style.opacity=o;mid.style.transform=`scale(${1+p*.9})`;mid.style.visibility=o?'visible':'hidden';
+  }
+};
+if(still)place(0);else{const loop=t=>{place(t);requestAnimationFrame(loop)};requestAnimationFrame(loop)}
+
+/* Changing word */
+const V=['detect','respond','investigate','assess','build'];let v=0;
+if(!still)setInterval(()=>{if(document.hidden)return;const b=$('verb');b.classList.remove('flip');void b.offsetWidth;b.classList.add('flip');setTimeout(()=>b.textContent=V[v=(v+1)%5],240)},2400);
+
+/* Projects behind the doors */
+const J=[
+ ['Detect','Rule-based network intrusion detection','Reads network traffic, spots activity that should not be there, and applies the detection rules I wrote to catch it. Try it yourself: one packet in this capture is wrong.','Network analysis, detection logic, MITRE ATT&amp;CK'],
+ ['Respond','Rapid-triage framework for ransomware','A repeatable first-response workflow: establish what has happened, then decide what to contain before anything else.','Incident response, NIST incident response concepts'],
+ ['Investigate','Digital forensics investigation','Acquiring evidence, analysing it, and writing up what the artefacts show so that somebody else can follow and check it.','Autopsy, FTK Imager'],
+ ['Assess','Vulnerability assessment of a power company','A full assessment report for a fictional critical infrastructure operator, set as coursework. It covers physical, external and internal findings, with a risk register.','Vulnerability scanning, risk assessment, report writing'],
+ ['Build','SecureVault password manager','A password manager written in Python, built around encrypted storage and authentication.','Python, applied encryption']
+];
+const P=[
+ ['DNS','10.0.4.21','Standard query A outlook.office.com','#d3ebff','Normal','A laptop looking up Outlook. A common name and an ordinary record type.'],
+ ['DNS','10.0.4.1','Standard query response A 198.51.100.24','#d3ebff','Normal','The local DNS server answering the lookup above.'],
+ ['TCP','10.0.4.21','51532 → 443 [SYN]','#e4e2ff','Normal','The same laptop opening a connection to the address it was just given.'],
+ ['DNS','10.0.4.37','Standard query TXT 4d5a90000300.c7f1e08b2a94.cdn-sync.example','#d3ebff','That is the one: possible DNS tunnelling','The subdomains look like encoded data, and TXT lookups are unusual from a normal PC. The first label starts with 4d5a, the opening bytes of a Windows program. Next I would check how often 10.0.4.37 does this and which process is asking, then decide whether to isolate it. MITRE ATT&CK T1071.004.'],
+ ['DHCP','0.0.0.0','DHCP Request','#fff0c9','Normal','A device asking for its IP address. It has none yet, so 0.0.0.0 is expected.'],
+ ['HTTP','10.0.4.15','GET /connecttest.txt HTTP/1.1','#e0f8c4','Normal','Windows checking whether it has internet access. Unencrypted, but expected.']
+];
+const BAD=3,row=$('row'),room=$('room');
+row.innerHTML=J.map((j,i)=>`<button class="door" data-i="${i}" aria-expanded="false" aria-controls="room" style="--c:${C[i]}"><span class="in">${art(i)}</span><span class="leaf l"></span><span class="leaf r"></span><span class="sign">${j[0]}</span><span class="led"></span></button>`).join('');
+const cap=`<div class="cap"><div class="top"><span>Which packet should not be there?</span><button id="show">Show me</button></div><div id="pks">${P.map((p,i)=>`<button class="pk" data-i="${i}" aria-pressed="false" style="--k:${p[3]}"><span>${p[0]}</span><span>${p[1]}</span><span>${p[2]}</span></button>`).join('')}</div><div id="why"><b>Pick a packet</b><p>Click a row to see how I would read it. This is a short made-up excerpt, not real traffic.</p></div></div>`;
+const open=i=>{
+  [...row.children].forEach((d,n)=>d.setAttribute('aria-expanded',n===i));
+  const j=J[i];room.style.setProperty('--c',C[i]);
+  room.innerHTML=`<div class="two"><div class="txt"><h3>${j[1]}</h3><p>${j[2]}</p><p>${j[3]}</p></div><div class="art">${i?art(i):cap}</div></div>`;
+};
+row.addEventListener('click',e=>{const d=e.target.closest('.door');if(d)open(+d.dataset.i)});
+open(0);
+room.addEventListener('click',e=>{
+  const b=e.target.closest('.pk'),i=b?+b.dataset.i:e.target.id==='show'?BAD:-1;if(i<0)return;
+  [...$('pks').children].forEach((x,n)=>{x.setAttribute('aria-pressed',n===i);if(n===i&&i===BAD)x.classList.add('hit')});
+  const h=document.createElement('b'),t=document.createElement('p');h.textContent=P[i][4];t.textContent=P[i][5];$('why').replaceChildren(h,t);
+});
+$('more').innerHTML=[[5,'IoT security','Security problems in connected devices, an encryption-based mitigation, and a way to test whether it holds up.'],[6,'Network design','Topologies built, configured and debugged in Cisco Packet Tracer.'],[7,'FIFA 23 website','A multi-page site written by hand in HTML and CSS, 2024.','fifa23/']].map(m=>`<li>${art(m[0])}<h3>${m[3]?`<a href="${m[3]}">${m[1]}</a>`:m[1]}</h3><p>${m[2]}</p></li>`).join('');
+
+/* Torch and light switch */
+const hall=$('hall'),torch=$('torch');
+hall.addEventListener('pointermove',e=>{const r=hall.getBoundingClientRect();torch.style.setProperty('--x',e.clientX-r.left+'px');torch.style.setProperty('--y',e.clientY-r.top+'px')});
+const light=on=>{document.documentElement.classList.toggle('lit',on);$('sw').setAttribute('aria-pressed',on)};
+try{light(localStorage.getItem('lights')==='on')}catch{}
+$('sw').addEventListener('click',()=>{const on=!document.documentElement.classList.contains('lit');light(on);try{localStorage.setItem('lights',on?'on':'off')}catch{}});
+
+/* Timeline year */
+const items=[...document.querySelectorAll('#time li')];
+const year=()=>{let k=0;items.forEach((l,i)=>{if(l.getBoundingClientRect().top<innerHeight*.55)k=i});items.forEach((l,i)=>l.classList.toggle('on',i===k));$('yr').textContent=items[k].dataset.y};
+addEventListener('scroll',year,{passive:true});year();
+
+const copy=$('copy');
+copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText('mnajwan2004@gmail.com');copy.textContent='Email copied'}catch{copy.textContent='Select the address to copy it'}setTimeout(()=>copy.textContent='Copy email',2500)});
+}
+</script>
 </body>
 </html>
