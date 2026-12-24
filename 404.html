@@ -15,7 +15,7 @@ a{position:relative;display:inline-flex;align-items:center;min-height:50px;margi
 <h1>Nothing here. I checked.</h1><p>The link may be old, or typed slightly wrong.</p><a href="/">Go to my portfolio</a>
 <script>
 {const c=document.getElementById('c'),x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;let P=[],W,H,D,mx=-999,my=-999,t0=performance.now();
-const size=()=>{D=Math.min(1.6,devicePixelRatio||1);W=innerWidth;H=innerHeight;c.width=W*D;c.height=H*D;const Z=Math.min(W*.8,H*.56),e=2.5,n=Z/e|0,o=document.createElement('canvas');o.width=o.height=n;const q=o.getContext('2d',{willReadFrequently:true});q.scale(n/100,n/100);q.fillStyle=q.strokeStyle='#fff';q.lineWidth=10;q.lineCap='round';
+const size=()=>{D=Math.min(1.6,devicePixelRatio||1);W=innerWidth;H=innerHeight;c.width=W*D;c.height=H*D;const Z=Math.min(W*.8,H*.56),e=2.5,n=Z/e|0,o=document.createElement('canvas');o.width=o.height=n;const q=o.getContext('2d',{willReadFrequently:true});q.scale(n/100,n/100);q.translate(6,15);q.scale(.85,.85);q.fillStyle=q.strokeStyle='#fff';q.lineWidth=10;q.lineCap='round';
  q.save();q.translate(71,40);q.rotate(.62);q.translate(-71,-40);q.stroke(new Path2D('M29 44V28a21 21 0 0 1 42 0V44'));q.restore();q.beginPath();q.roundRect(14,48,72,48,8);q.fill();
  q.globalCompositeOperation='destination-out';q.beginPath();q.arc(50,67,7,0,7);q.fill();q.fillRect(47,67,6,16);q.lineWidth=2.6;q.stroke(new Path2D('M24 46 32 58 26 68 36 80 31 98'));
  const d=q.getImageData(0,0,n,n).data;P=[];for(let j=0;j<n;j++)for(let i=0;i<n;i++)if(d[(j*n+i)*4+3]>120&&Math.random()<.62-.4*(i+j)/(2*n))P.push({a:(W-Z)/2+i*e,b:H*.06+j*e,x:Math.random()*W,y:Math.random()*H,u:0,v:0,k:.015+Math.random()*.03});if(still)draw()};
