@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Page not found, Mohammed Najwan</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;900&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0}html{color-scheme:dark}body{min-height:100vh;min-height:100svh;background:#06070d;color:#f3f5fb;font:500 19px/1.5 "Red Hat Display",system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:14px;padding:24px 20px clamp(36px,8vh,90px);text-align:center;overflow:hidden}
+canvas{position:fixed;inset:0;width:100%;height:100%}h1{position:relative;font-size:clamp(38px,7vw,92px);font-weight:900;letter-spacing:-.045em;line-height:1}p{position:relative;color:#a9b0c3}
+a{position:relative;display:inline-flex;align-items:center;min-height:50px;margin-top:8px;padding:0 26px;border-radius:99px;background:#ff4256;color:#14040a;font-weight:700;text-decoration:none}a:hover{background:#fff}a:focus-visible{outline:3px solid #fff;outline-offset:4px}
+</style>
+</head>
+<body>
+<canvas id="c" aria-hidden="true"></canvas>
+<h1>Nothing here. I checked.</h1><p>The link may be old, or typed slightly wrong.</p><a href="/">Go to my portfolio</a>
+<script>
+{const c=document.getElementById('c'),x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;let P=[],W,H,D,mx=-999,my=-999,t0=performance.now();
+const size=()=>{D=Math.min(1.6,devicePixelRatio||1);W=innerWidth;H=innerHeight;c.width=W*D;c.height=H*D;const Z=Math.min(W*.8,H*.56),e=2.5,n=Z/e|0,o=document.createElement('canvas');o.width=o.height=n;const q=o.getContext('2d',{willReadFrequently:true});q.scale(n/100,n/100);q.fillStyle=q.strokeStyle='#fff';q.lineWidth=10;q.lineCap='round';
+ q.save();q.translate(71,40);q.rotate(.62);q.translate(-71,-40);q.stroke(new Path2D('M29 44V28a21 21 0 0 1 42 0V44'));q.restore();q.beginPath();q.roundRect(14,48,72,48,8);q.fill();
+ q.globalCompositeOperation='destination-out';q.beginPath();q.arc(50,67,7,0,7);q.fill();q.fillRect(47,67,6,16);q.lineWidth=2.6;q.stroke(new Path2D('M24 46 32 58 26 68 36 80 31 98'));
+ const d=q.getImageData(0,0,n,n).data;P=[];for(let j=0;j<n;j++)for(let i=0;i<n;i++)if(d[(j*n+i)*4+3]>120&&Math.random()<.62-.4*(i+j)/(2*n))P.push({a:(W-Z)/2+i*e,b:H*.06+j*e,x:Math.random()*W,y:Math.random()*H,u:0,v:0,k:.015+Math.random()*.03});if(still)draw()};
+const draw=()=>{x.setTransform(D,0,0,D,0,0);x.clearRect(0,0,W,H);x.fillStyle='#e9edfa';for(const p of P){if(still){p.x=p.a;p.y=p.b}else{const dx=p.x-mx,dy=p.y-my,d=dx*dx+dy*dy;p.u+=(p.a-p.x)*p.k;p.v+=(p.b-p.y)*p.k;if(d<6400){const f=(6400-d)/6400*3/(Math.sqrt(d)+1);p.u+=dx*f;p.v+=dy*f}p.u*=.83;p.v*=.83;p.x+=p.u;p.y+=p.v}x.fillRect(p.x,p.y,1.8,1.8)}};
+size();addEventListener('resize',size);addEventListener('pointermove',e=>{mx=e.clientX;my=e.clientY});document.documentElement.addEventListener('pointerleave',()=>mx=-999);
+if(!still){const l=()=>{draw();requestAnimationFrame(l)};l()}}
+</script>
+<script data-goatcounter="https://najwan786.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
