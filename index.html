@@ -7,7 +7,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Mohammed Najwan portfolio</title>
+<title>Mohammed Najwan, cyber security graduate in the UAE</title>
 <meta name="description" content="Mohammed Najwan, cyber security graduate in Sharjah, UAE. Projects in intrusion detection, incident response, digital forensics and vulnerability assessment.">
 <meta property="og:image" content="https://najwan786.github.io/og.png">
 <meta property="og:image:width" content="1200">
@@ -243,25 +243,33 @@ h1 small{display:block;font-size:clamp(26px,3.7vw,50px);letter-spacing:-.03em;ma
 #ps{font-weight:700}
 @media(max-width:800px){.ph{grid-template-columns:minmax(0,1fr)}.fd{order:-1;min-height:250px}}
 </style>
-<section class="w sec" id="phish" dir="ltr"><h2>Spot the phish</h2><p class="hint">There are six warning signs in this email. Click anything that looks wrong. The company and the email are invented.</p>
+<section class="w sec" id="try" dir="ltr"><h2>Try it yourself</h2>
+<div class="tabs" role="tablist" aria-label="Things to try"><button role="tab" id="t-queue" aria-controls="queue" aria-selected="true">Clear the queue</button><button role="tab" id="t-phish" aria-controls="phish" aria-selected="false" tabindex="-1">Spot the phish</button><button role="tab" id="t-headers" aria-controls="headers" aria-selected="false" tabindex="-1">Read the header</button></div>
+<div class="pan" id="queue" role="tabpanel" aria-labelledby="t-queue"><p class="hint">Ten alerts, 60 seconds. Decide what happens to each one, like a SOC analyst on shift. The alerts are invented.</p>
+<div class="q" id="qz"><div class="qbar"><i id="qb"></i></div><div class="qhead"><span id="qn">10 alerts waiting</span><span id="qt">60 seconds</span></div>
+<div id="qcard" tabindex="-1"><h3>Ready for your shift?</h3><p>Ignore what is harmless. Investigate what needs a closer look. Escalate what cannot wait.</p></div>
+<div class="qact" id="qa"><button class="btn" id="qs">Start the shift</button></div></div><ol id="qr" hidden></ol></div>
+<div class="pan" id="phish" role="tabpanel" aria-labelledby="t-phish" hidden><p class="hint">There are six warning signs in this email. Click anything that looks wrong. The company and the email are invented.</p>
 <div class="ph"><div class="mail"><div class="meta"><b>From:</b> <button class="cl" data-k="0">IT Support &lt;support@company-helpdesk.example&gt;</button><br><b>To:</b> <button class="cl" data-k="6">finance@company.example</button><br><b>Sent:</b> <button class="cl" data-k="7">Tuesday, 10:14</button></div>
 <h3 style="margin-top:16px"><button class="cl" data-k="1">URGENT: your mailbox will be deleted in 2 hours</button></h3>
 <p><button class="cl" data-k="2">Dear user,</button></p><p>We found a problem with your mailbox. To keep your emails, sign in here:</p><p><button class="cl lk" data-k="3">https://portal.company.example</button></p>
 <p><button class="cl" data-k="4">Reply with your password and the 6-digit code we send you.</button></p><p>If the link does not open, use the attached form.</p><button class="cl at" data-k="5">Mailbox_Form.html</button></div>
-<div class="fd"><p id="ps" style="margin:0 0 18px"></p><div aria-live="polite"><h3 id="ph3">Take a look</h3><p id="pp1">Read it like it landed in your own inbox. What would make you stop?</p><p id="pp2"></p></div><button class="btn alt" id="pall">Show me all six</button></div></div></section>
-
-<style>
-#play,footer{color:var(--ink)}#play{background:#0b0d16;border-block:1px solid var(--line);text-align:center}
-#play>p{color:var(--soft);margin:16px auto 32px;max-width:34em}
-.game{position:relative;max-width:980px;margin:auto}
-#g{display:block;width:100%;border:1px solid #ffffff33;border-radius:10px;background:#05060b;touch-action:pan-y;cursor:none}
-.hud{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:14px;font-weight:700;text-align:left}
-.hud span{font-variant-numeric:tabular-nums}
-</style>
-<section class="w sec" id="play" dir="ltr"><h2>Clear the threats</h2><p>You are the firewall. Move the red bar with your mouse, finger or arrow keys, and bounce the ball until nothing is left.</p>
-  <div class="game"><canvas id="g" tabindex="0" aria-label="Brick-breaking game. Bricks spell block threats."></canvas>
-  <div class="hud"><span id="left"></span><button class="btn" id="start">Start game</button><span id="lives"></span></div></div>
+<div class="fd"><p id="ps" style="margin:0 0 18px"></p><div aria-live="polite"><h3 id="ph3">Take a look</h3><p id="pp1">Read it like it landed in your own inbox. What would make you stop?</p><p id="pp2"></p></div><button class="btn alt" id="pall">Show me all six</button></div></div></div>
+<div class="pan" id="headers" role="tabpanel" aria-labelledby="t-headers" hidden><p class="hint">Every email carries a hidden header that shows where it really came from. Click each marked part. The email is invented.</p>
+<div class="ph"><pre class="hdr">Return-Path: <button class="cl" data-h="0">&lt;bounce@mailer-4471.example&gt;</button>
+Received: from <button class="cl" data-h="1">mailer-4471.example (203.0.113.50)</button>
+  by mx.company.example; Thu, 24 Dec 2026 09:12:04 +0400
+Authentication-Results: mx.company.example;
+  <button class="cl" data-h="2">spf=pass smtp.mailfrom=mailer-4471.example</button>;
+  <button class="cl" data-h="3">dkim=none (message not signed)</button>;
+  <button class="cl" data-h="4">dmarc=fail (p=none) header.from=company.example</button>
+From: <button class="cl" data-h="5">"Payroll" &lt;payroll@company.example&gt;</button>
+Reply-To: <button class="cl" data-h="6">payroll.company@freemail.example</button>
+To: finance@company.example
+Subject: Updated bank details needed today</pre><div class="fd"><p id="hs" style="margin:0 0 18px;font-weight:700"></p><div aria-live="polite"><h3 id="hh">Start with the checks</h3><p id="h1p">SPF, DKIM and DMARC are the three checks a mail server runs. One of them passed here. Does that make the email safe?</p><p id="h2p"></p></div><button class="btn alt" id="hv">Show me the verdict</button></div></div></div>
 </section>
+
+
 
 <style>
 .cert{display:grid;grid-template-columns:clamp(72px,11vw,130px) minmax(0,1fr);gap:20px 40px;align-items:center;margin-top:clamp(32px,5vw,56px);padding:clamp(24px,3.4vw,44px);border-radius:16px;background:var(--red);color:#14040a}.cert svg{width:100%}.cert h3{font-size:clamp(27px,4.2vw,52px);font-weight:900;letter-spacing:-.04em;line-height:1.02}.cert p{margin-top:12px;font-size:18px;font-weight:500;max-width:36em}
@@ -286,6 +294,8 @@ main,footer{overflow-x:clip}.bg{position:relative}.bg li{position:relative;borde
   <li><b>2026 to now</b><h3>In-house IT and email security</h3><p>Al Othaiman General Trading, Sharjah. I look after IT, including email security, phishing and the company website, alongside administration and accounts work.</p></li>
   <li><b>Languages</b><h3>English, Malayalam, Hindi, Urdu, Arabic</h3><p>Malayalam is my native language. English is fluent, Hindi and Urdu professional, and Arabic intermediate.</p></li>
 </ul></section>
+<section class="w sec" id="ask" dir="ltr"><h2>Ask me</h2><p class="hint" style="font-size:18px">Six questions a SOC interviewer might start with.</p><div class="qa"><details name="ask"><summary>Why do you want to work in a SOC?</summary><div><p>I like problems with an answer you can prove. An alert is a question: what is this, how far did it get, and what do we do now? I enjoy working that out and writing it down so somebody else can check it.</p></div></details><details name="ask"><summary>An alert comes in. What do you do first?</summary><div><p>I find out what fired, which user and device it belongs to, and whether that is normal for them. Then I look at what happened just before and just after.</p><p>If it is harmless, I close it and write why. If it is not, I work out how far it got and pass it on with the evidence.</p></div></details><details name="ask"><summary>Somebody reports a phishing email. Then what?</summary><div><p>I check the header and the link without opening them on my own machine. If it is bad, I look for the same email in other mailboxes, remove it, and block the sender and link.</p><p>Then the important question: did anyone click or reply? If they did, I sign the account out everywhere, reset the password and check for new inbox rules.</p></div></details><details name="ask"><summary>A laptop has ransomware. Do you switch it off?</summary><div><p>Not straight away, if I can cut it off from the network instead. Switching it off wipes the memory, and the encryption keys may still be in there.</p><p>If I cannot isolate it and files are still being encrypted, stopping the damage comes first. My final-year research was about exactly this choice.</p></div></details><details name="ask"><summary>How do you know it is a false positive?</summary><div><p>I need a reason I can point to, such as a planned scan, a known admin task or a change ticket. "It looks fine" is not a reason. If I cannot explain it, it stays open.</p></div></details><details name="ask"><summary>What do you not know yet?</summary><div><p>I have not worked in a SOC. My investigations so far come from coursework and practice data, plus handling email security in my current job.</p><p>I am still learning the deeper end of Ghidra and IDA Pro, and I am studying towards CompTIA Security+.</p></div></details></div></section>
+
 </main>
 
 <style>
@@ -340,6 +350,18 @@ footer{background:radial-gradient(ellipse at 20% 110%,#5a1530,#06070d 62%)}
 #co{max-height:50vh;overflow-y:auto;white-space:pre-wrap;overflow-wrap:anywhere}#co b{color:var(--red);font-weight:600}#cf{display:flex;gap:10px;align-items:center;margin-top:12px}#cf label{color:var(--red);font-weight:600}#ci{flex:1;min-width:0;min-height:44px;border:0;border-bottom:1.5px solid #ffffff55;background:none;color:inherit;font:inherit}#ci:focus{outline:0;border-color:var(--red)}
 [lang=ar] body,[lang=ar] button,#da{font-family:Cairo,"Red Hat Display",sans-serif}[lang=ar] h2,[lang=ar] h3,[lang=ar] .tile h3,[lang=ar] #say{letter-spacing:0;line-height:1.35}[lang=ar] em{font-style:normal}[lang=ar] #quick h2{padding-right:0;padding-left:60px}[lang=ar] #qx{right:auto;left:16px}
 footer{padding-bottom:96px!important}
+.tabs{display:flex;gap:clamp(18px,3vw,44px);margin-top:clamp(24px,3.4vw,44px);border-bottom:1px solid var(--line);overflow-x:auto;scrollbar-width:none}.tabs button{flex:none;min-height:56px;padding:0;border:0;border-bottom:5px solid #0000;background:none;color:var(--soft);font-size:clamp(19px,2.3vw,28px);font-weight:900;letter-spacing:-.03em;white-space:nowrap;transition:color .2s}.tabs button:hover,.tabs [aria-selected=true]{color:var(--ink)}.tabs [aria-selected=true]{border-color:var(--red)}.tabs button:focus-visible{outline-offset:-3px}
+.pan{padding-top:clamp(24px,3vw,40px)}.pan .hint{font-size:18px;max-width:38em}
+.q{margin-top:clamp(24px,3vw,40px);background:#fff;color:#0b0d16;border-radius:18px;overflow:hidden;--ink:#0b0d16;--soft:#4a5166;--alt:#0b0d1666;--alth:#0b0d1612;--bh:#0b0d16;--bhc:#fff}.lt .q,.lt .hdr{box-shadow:inset 0 0 0 1.5px #0b0d1633}
+.qbar{height:10px;background:#0b0d161a}.qbar i{display:block;height:100%;background:var(--red);transform-origin:0 50%}.qhead{display:flex;justify-content:space-between;gap:16px;padding:18px clamp(20px,3.4vw,44px) 0;font-weight:700;color:#4a5166}
+#qcard{min-height:clamp(230px,24vw,290px);padding:clamp(20px,3vw,36px) clamp(20px,3.4vw,44px);outline:0}#qcard h3{font-size:clamp(28px,4.4vw,56px);font-weight:900;letter-spacing:-.045em;line-height:1.02;max-width:17em}#qcard p{margin-top:16px;font-size:clamp(18px,1.7vw,21px);line-height:1.45;max-width:36em}
+#qcard.in>*{animation:qin .3s cubic-bezier(.2,.9,.3,1)}@keyframes qin{from{opacity:0;transform:translateX(40px)}}
+.qact{display:flex;flex-wrap:wrap;gap:12px;padding:0 clamp(20px,3.4vw,44px) clamp(22px,3vw,40px)}.qact .btn{font-size:18px}.qact.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}.qact.three .btn{justify-content:center;min-height:60px;padding:0 8px}
+#qr{margin:clamp(24px,3vw,40px) 0 0;padding:0;list-style:none}#qr li{display:grid;grid-template-columns:minmax(0,1.1fr) 11em minmax(0,1.5fr);gap:4px 32px;padding:18px 0;border-top:1px solid var(--line);align-items:baseline}#qr b{font-size:19px;line-height:1.3}#qr p{font-size:17px;color:var(--soft)}#qr .no{color:var(--red)}
+.hdr{margin:0;padding:clamp(18px,2.6vw,34px);background:#fff;color:#4a5166;border-radius:18px;font:16px/2.1 "JetBrains Mono",monospace;white-space:pre-wrap;overflow-wrap:anywhere}.hdr .cl{color:#0b0d16;background:#eceff6;margin:0;font-weight:600}.hdr .cl:hover{background:#ffe1e5}.hdr .cl.ok{background:var(--red);color:#14040a}.hdr .cl.good{background:#0b0d16;color:#fff}.hdr :focus-visible{outline-color:#1747c0}
+.qa{margin-top:clamp(28px,4vw,48px);border-bottom:1px solid var(--line)}.qa details{border-top:1px solid var(--line)}.qa summary{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:clamp(18px,2.2vw,28px) 0;cursor:pointer;list-style:none;font-size:clamp(23px,3.2vw,42px);font-weight:900;letter-spacing:-.035em;line-height:1.1;transition:color .2s}.qa summary::-webkit-details-marker{display:none}.qa summary::after{content:"";flex:none;width:24px;height:24px;background:linear-gradient(currentColor 0 0) 50%/100% 4px no-repeat,linear-gradient(currentColor 0 0) 50%/4px 100% no-repeat;transition:transform .35s cubic-bezier(.3,1.5,.5,1)}.qa summary:hover,.qa [open] summary{color:var(--red)}.qa [open] summary::after{transform:rotate(45deg)}
+.qa details div{padding:0 48px clamp(26px,3vw,40px) 0;font-size:clamp(18px,1.7vw,21px);line-height:1.5}.qa details p{max-width:36em}.qa details p+p{margin-top:12px}
+#dock.off{opacity:0;visibility:hidden}@media(max-width:600px){.tabs{gap:8px;justify-content:space-between}.tabs button{font-size:min(16px,3.8vw)}}@media(max-width:800px){#qr li{grid-template-columns:minmax(0,1fr)}.hdr{font-size:14.5px}.qact.three .btn{font-size:16px;padding:0 4px}#headers .fd{min-height:300px}}
 #th{width:44px;height:44px;padding:0;border:0;border-radius:50%;background:none;color:var(--ink);line-height:0}#th:hover{background:var(--alth)}#th svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.1;stroke-linecap:round;stroke-linejoin:round}#th .mo,.lt #th .su{display:none}.lt #th .mo{display:inline}
 header{column-gap:22px}@media(max-width:700px){#th{order:1;margin-right:-6px}header{column-gap:13px}}
 .lt #name path{fill:var(--ink)}.lt #name{filter:drop-shadow(0 0 14px #fff) drop-shadow(0 0 5px #fff)}
@@ -513,38 +535,48 @@ const scroll=()=>{
 };
 addEventListener('scroll',scroll,{passive:true});scroll();
 
-/* ---------- Game ---------- */
-const F={B:'11110100011000111110100011000111110',L:'10000100001000010000100001000011111',O:'01110100011000110001100011000101110',C:'01110100011000010000100001000101110',K:'10001100101010011000101001001010001',T:'11111001000010000100001000010000100',H:'10001100011000111111100011000110001',R:'11110100011000111110101001001010001',E:'11111100001000011110100001000011111',A:'01110100011000111111100011000110001',S:'01111100001000001110000010000111110'};
-const g=$('g'),c=g.getContext('2d'),COLS=47;let gw,gh,u,bricks=[],ball,pad,lives,run=false,raf=0,last=0,keys={},state='idle';
-const make=()=>{bricks=[];['BLOCK','THREATS'].forEach((wd,l)=>{const x0=(COLS-(wd.length*6-1))/2;[...wd].forEach((q,n)=>[...F[q]].forEach((b,i)=>{if(b==='1')bricks.push({x:x0+n*6+i%5,y:3+l*9+(i/5|0),r:l===1&&Math.random()<.16})}))})};
-const reset=()=>{pad=COLS/2;ball={x:COLS/2,y:28,vx:(Math.random()<.5?-1:1)*9,vy:-19}};
-const hud=()=>{$('left').textContent=`${bricks.length} left`;$('lives').textContent=lives===1?'1 life':`${lives} lives`};
-const fit=()=>{const d=Math.min(2,devicePixelRatio||1);gw=g.clientWidth;u=gw/COLS;gh=u*32;g.style.height=gh+'px';g.width=gw*d;g.height=gh*d;c.setTransform(d,0,0,d,0,0);paint()};
-const paint=()=>{
-  c.clearRect(0,0,gw,gh);
-  for(const b of bricks){c.fillStyle=b.r?R:'#e8ecf8';c.fillRect(b.x*u+.5,b.y*u+.5,u-1.2,u-1.2)}
-  c.fillStyle=R;c.beginPath();c.roundRect((pad-4)*u,30*u,8*u,u*.8,u*.4);c.fill();
-  c.fillStyle='#fff';c.beginPath();c.arc(ball.x*u,ball.y*u,u*.5,0,7);c.fill();
-  if(state==='won'||state==='lost'){c.fillStyle='#fff';c.font=`900 ${u*3.4}px "Red Hat Display",sans-serif`;c.textAlign='center';c.fillText(state==='won'?'All clear':'They got through',gw/2,u*24)}
-};
-const stop=(s,label)=>{run=false;state=s;$('start').textContent=label;cancelAnimationFrame(raf);paint()};
-const step=dt=>{
-  if(keys.ArrowLeft)pad-=34*dt;if(keys.ArrowRight)pad+=34*dt;pad=Math.max(4,Math.min(COLS-4,pad));
-  ball.x+=ball.vx*dt;ball.y+=ball.vy*dt;
-  if(ball.x<.5){ball.x=.5;ball.vx=Math.abs(ball.vx)}if(ball.x>COLS-.5){ball.x=COLS-.5;ball.vx=-Math.abs(ball.vx)}if(ball.y<.5){ball.y=.5;ball.vy=Math.abs(ball.vy)}
-  if(ball.vy>0&&ball.y>29.5&&ball.y<31.2&&Math.abs(ball.x-pad)<4.5){const a=(ball.x-pad)/4.5*1.05,sp=Math.min(30,Math.hypot(ball.vx,ball.vy)*1.02);ball.vx=Math.sin(a)*sp;ball.vy=-Math.cos(a)*sp;ball.y=29.4}
-  const k=bricks.findIndex(b=>ball.x>b.x-.45&&ball.x<b.x+1.45&&ball.y>b.y-.45&&ball.y<b.y+1.45);
-  if(k>=0){const b=bricks[k],dx=ball.x-b.x-.5,dy=ball.y-b.y-.5;if(Math.abs(dx)>Math.abs(dy))ball.vx=Math.abs(ball.vx)*Math.sign(dx);else ball.vy=Math.abs(ball.vy)*Math.sign(dy||1);
-    const q=b.r?3.2:1.5;bricks=bricks.filter(o=>Math.hypot(o.x-b.x,o.y-b.y)>q);hud();if(!bricks.length)return stop('won','Play again')}
-  if(ball.y>33){lives--;hud();if(lives<=0)return stop('lost','Try again');const p=pad;reset();pad=p;ball.x=p}
-};
-const tick=t=>{if(!run)return;const dt=Math.min(.032,(t-last)/1000);last=t;for(let i=0;i<2&&run;i++)step(dt/2);if(run){paint();raf=requestAnimationFrame(tick)}};
-const go=()=>{run=true;state='on';last=performance.now();$('start').textContent='Pause';raf=requestAnimationFrame(tick)};
-make();reset();lives=3;hud();fit();addEventListener('resize',fit);document.fonts?.ready.then(paint);
-$('start').addEventListener('click',()=>{if(run)return stop('paused','Resume');if(state==='won'||state==='lost'){make();reset();lives=3;hud()}go();g.focus({preventScroll:true})});
-g.addEventListener('pointermove',e=>{pad=Math.max(4,Math.min(COLS-4,(e.clientX-g.getBoundingClientRect().left)/u));if(!run)paint()});
-addEventListener('keydown',e=>{if(run&&/^Arrow(Left|Right)$/.test(e.key)){keys[e.key]=1;e.preventDefault()}});addEventListener('keyup',e=>{keys[e.key]=0});
-new IntersectionObserver(e=>{if(!e[0].isIntersecting&&run)stop('paused','Resume')}).observe(g);
+/* ---------- Tabs ---------- */
+const tabs=[...document.querySelectorAll('.tabs button')],openTab=(id,go)=>{tabs.forEach(t=>{const on=t.id==='t-'+id;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;$(t.getAttribute('aria-controls')).hidden=!on});if(go)$('try').scrollIntoView()};
+document.querySelector('.tabs').addEventListener('click',e=>{const t=e.target.closest('button');if(t){openTab(t.id.slice(2));t.scrollIntoView({block:'nearest',inline:'center'})}});
+document.querySelector('.tabs').addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(!d)return;const n=tabs[(tabs.indexOf(document.activeElement)+d+tabs.length)%tabs.length];openTab(n.id.slice(2));n.focus()});
+const tabHash=()=>{const h=location.hash.slice(1);if(['queue','phish','headers'].includes(h))openTab(h,true)};tabHash();addEventListener('hashchange',tabHash);
+
+/* ---------- Alert queue: 0 ignore, 1 investigate, 2 escalate ---------- */
+const AL=[
+ ['Port scan inside the network','10.0.5.20 touched 1,000 ports on 40 machines. That address is the company vulnerability scanner, at its usual time.',0,'The scanner did its scheduled job. Close it and note why. Better still, tune the rule so it stops firing.'],
+ ['Word opened PowerShell','A hidden, encoded command ran from a document. The same laptop then contacted a website nobody here has used before.',2,'Word has no good reason to do this. The laptop is probably running somebody else\u2019s code, so isolate it now.'],
+ ['Three failed sign-ins, then a success','Same user, same laptop, same office, 8:02am.',0,'Somebody mistyped a password on a familiar machine. Nothing else is unusual.'],
+ ['A user reported a strange email','It asks for a password reset. Nobody has clicked it so far.',1,'Check the sender and the link, then see who else received it. It becomes urgent if someone clicked.'],
+ ['Files are being renamed','400 files a minute on the shared drive are changing to .locked.',2,'That is what ransomware looks like while it is running. Every minute costs files.'],
+ ['First sign-in from Turkey','The second check was passed. There is no travel on record for this user.',1,'It could be a holiday or a stolen session. A quick call to the user and a look at what they did next will settle it.'],
+ ['Test virus file blocked','The antivirus stopped the EICAR file on IT\u2019s test machine, during a planned test.',0,'EICAR is a harmless file made for testing antivirus. It was planned and it was blocked.'],
+ ['New admin account at 2:40am','No change ticket. It has just turned off antivirus on two servers.',2,'New admin, odd hour, protection switched off. That is an attacker getting comfortable.'],
+ ['9,000 odd DNS lookups','One PC asked for long, random-looking names under a single domain within an hour.',1,'This can be data leaving through DNS, or just a security tool. Find out which program is asking before raising the alarm.'],
+ ['New forwarding rule in finance','All mail now goes to an outside address. The user says they did not set it up.',2,'The user has confirmed it was not them, so somebody else is in the mailbox. This often comes before invoice fraud.']];
+const CH=['Ignore','Investigate','Escalate'],qc=$('qcard'),qa=$('qa');let qo=[],qi=0,got={},qe=0,qtm=0,live=false;
+const qshow=(h,p)=>{qc.classList.remove('in');qc.innerHTML=`<h3>${h}</h3><p>${p}</p>`;void qc.offsetWidth;if(!still)qc.classList.add('in')};
+const qnext=()=>{if(qi>=qo.length)return qend();const a=AL[qo[qi]];$('qn').textContent=`Alert ${qi+1} of 10`;qshow(a[0],a[1])};
+const qtick=()=>{if(!live)return;const l=Math.max(0,qe-Date.now());$('qt').textContent=`${Math.ceil(l/1000)} seconds`;$('qb').style.transform=`scaleX(${l/6e4})`;if(l<=0)qend();else qtm=setTimeout(qtick,100)};
+const qstart=()=>{qo=AL.map((_,i)=>i);for(let i=9;i>0;i--){const m=Math.random()*(i+1)|0;[qo[i],qo[m]]=[qo[m],qo[i]]}qi=0;got={};live=true;$('qr').hidden=true;qa.className='qact three';qa.innerHTML=CH.map((c,i)=>`<button class="btn${i<2?' alt':''}" data-c="${i}">${c}</button>`).join('');qe=Date.now()+6e4;qnext();qtick();qc.focus({preventScroll:true});$('dock').classList.add('off');$('qz').scrollIntoView({block:'center'})};
+const qend=()=>{live=false;$('dock').classList.remove('off');clearTimeout(qtm);const ok=AL.filter((a,i)=>got[i]===a[2]).length,mi=AL.filter((a,i)=>a[2]===2&&got[i]!==2).length;
+  $('qn').textContent='Shift over';qshow(`${ok} of 10 right`,mi?`${mi} serious ${mi===1?'alert was':'alerts were'} not escalated. That is the mistake that hurts most, so it is the one I would practise.`:ok===10?'Nothing serious slipped through, and nobody was woken up for nothing. Good shift.':'You escalated everything serious. The rest is fine tuning, and teams draw that line in different places.');
+  qa.className='qact';qa.innerHTML='<button class="btn" id="qs">Play again</button>';
+  $('qr').innerHTML=qo.map(i=>{const a=AL[i],g=got[i];return`<li><b>${a[0]}</b><span class="${g===a[2]?'':'no'}"><b>${CH[a[2]]}</b><br>${g===a[2]?'You got it':g==null?'Time ran out':'You chose '+CH[g].toLowerCase()}</span><p>${a[3]}</p></li>`}).join('');$('qr').hidden=false;beep(ok>7?784:330,.3)};
+const qpick=c=>{if(!live)return;const i=qo[qi];got[i]=c;beep(c===AL[i][2]?660:240,.12);qi++;qnext()};
+qa.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;b.id==='qs'?qstart():qpick(+b.dataset.c)});
+addEventListener('keydown',e=>{if(live&&['1','2','3'].includes(e.key)&&!document.querySelector('dialog[open]')&&!$('queue').hidden)qpick(+e.key-1)});
+
+/* ---------- Email header ---------- */
+const HD=[['Where bounces go','If this email cannot be delivered, the error goes to mailer-4471.example, not to the company. This is also the address SPF checks.','Seen alone, this can be normal. Newsletters often do it.'],
+ ['The real sender','The company server recorded who connected to it: mailer-4471.example at 203.0.113.50. The sender cannot fake this line.','How I check: look up who owns the address and whether it has been reported before.'],
+ ['SPF passed, for the wrong domain','SPF asks if this server may send for mailer-4471.example. It may, because the attacker owns that domain. It says nothing about company.example.','A pass here fools a lot of people.'],
+ ['DKIM: no signature','A signed email proves its domain and that nobody changed it on the way. This one has no signature at all.','How I check: does real payroll mail from this company carry one? If so, this stands out.'],
+ ['DMARC caught it','DMARC asks if SPF or DKIM passed for the domain the reader sees. The reader sees company.example and neither did, so it fails.','It still arrived because p=none means "only report". Changing the policy to quarantine or reject would have stopped it.'],
+ ['What the reader sees','This is the only line most people ever look at, and the sender can type anything here.','How I check: compare it with the real sender in the Received line.'],
+ ['Where the answer goes','Press reply and it goes to a free mailbox, not to payroll. That is how they collect the bank details.','A Reply-To on a different domain is one of the quickest signs to spot.']];
+const hx=$('headers'),hf=new Set(),hsay=a=>{$('hh').textContent=a[0];$('h1p').textContent=a[1];$('h2p').textContent=a[2]},hcount=()=>$('hs').textContent=`Opened ${hf.size} of 7`;hcount();
+hx.addEventListener('click',e=>{const b=e.target.closest('.cl');if(!b)return;const k=+b.dataset.h;hf.add(k);b.classList.add(k===2||k===0?'good':'ok');beep(560,.12);hcount();hsay(HD[k])});
+$('hv').addEventListener('click',()=>hsay(['Verdict: a fake','The email claims to be payroll, came from an unrelated server, failed DMARC and sends replies to a free mailbox.','I would remove it from every inbox, block the domain, check whether anyone replied, and suggest a stricter DMARC policy.']));
 
 /* ---------- Case replay: six short scenes, starts when it is on screen ---------- */
 const FS=[['An alert comes in','Most of the queue is noise. One line stands out: a finance user has signed in from a country they have never used.',4200],
@@ -652,10 +684,10 @@ $('da').addEventListener('click',()=>arabic(document.documentElement.lang!=='ar'
 
 /* ---------- Command box and flag ---------- */
 const cd=$('cmd'),co=$('co'),ci=$('ci'),out=(t,b)=>{const d=document.createElement(b?'b':'div');d.style.display='block';d.textContent=t;co.append(d);co.scrollTop=co.scrollHeight},go2=q=>{cd.close();$(q).scrollIntoView()};
-const CM={help:()=>out('whoami   who I am\nskills   what I can do\nwork     my projects\ncase     an investigation, step by step\nphish    test your eye\nplay     the game\ncv       download my CV\ncontact  how to reach me\nquick    the one-minute version\nsound    on or off\nlight    light or dark version\nflag     enter a flag you found\nclear    empty this box\nexit     close'),
- whoami:()=>out('Mohammed Najwan\nCyber security graduate, Sharjah, UAE\nLooking for a SOC Analyst L1 role. Any shift.'),skills:()=>go2('skills'),work:()=>go2('work'),case:()=>go2('case'),phish:()=>go2('phish'),play:()=>go2('play'),contact:()=>go2('contact'),
+const CM={help:()=>out('whoami   who I am\nskills   what I can do\nwork     my projects\ncase     an investigation, step by step\nplay     clear the alert queue\nphish    test your eye\nheader   read an email header\nask      interview questions\ncv       download my CV\ncontact  how to reach me\nquick    the one-minute version\nsound    on or off\nlight    light or dark version\nflag     enter a flag you found\nclear    empty this box\nexit     close'),
+ whoami:()=>out('Mohammed Najwan\nCyber security graduate, Sharjah, UAE\nLooking for a SOC Analyst L1 role. Any shift.'),skills:()=>go2('skills'),work:()=>go2('work'),case:()=>go2('case'),phish:()=>{openTab('phish');go2('try')},header:()=>{openTab('headers');go2('try')},play:()=>{openTab('queue');go2('try')},ask:()=>go2('ask'),contact:()=>go2('contact'),
  cv:()=>{out('Opening my CV.');document.querySelector('#contact a[href$=".pdf"]').click()},quick:()=>{cd.close();qd.showModal()},arabic:()=>{cd.close();arabic(document.documentElement.lang!=='ar')},
- light:()=>{look(!LT);out(LT?'Light version.':'Dark version.')},sound:()=>{sound(!snd);out(snd?'Sound on.':'Sound off.')},clear:()=>co.textContent='',exit:()=>cd.close(),ls:()=>out('about  skills  work  case  phish  play  background  contact  .flag'),sudo:()=>out('You are not in the sudoers file. This incident will be reported.')};
+ light:()=>{look(!LT);out(LT?'Light version.':'Dark version.')},sound:()=>{sound(!snd);out(snd?'Sound on.':'Sound off.')},clear:()=>co.textContent='',exit:()=>cd.close(),ls:()=>out('about  skills  work  case  try  background  ask  contact  .flag'),sudo:()=>out('You are not in the sudoers file. This incident will be reported.')};
 const cmdOpen=()=>{if(cd.open)return;cd.showModal();if(!co.childNodes.length)out('Type help to see what I understand.');ci.focus()};
 $('dc').addEventListener('click',cmdOpen);
 addEventListener('keydown',e=>{if(e.key==='/'&&!e.ctrlKey&&!e.metaKey&&!/INPUT|TEXTAREA/.test(document.activeElement.tagName)&&!document.querySelector('dialog[open]')){e.preventDefault();cmdOpen()}});
